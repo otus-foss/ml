@@ -127,7 +127,7 @@ def response(spans, reason, units=0):
     return dict(spans=spans, reason=reason, units=units)
 
 
-def preflight(record, minimum, density):
+def preflight(record, minimum, density, *, adaptive=False):
     if type(minimum) is not int or minimum not in LENGTHS:
         return None, response([], "off")
     try:
@@ -146,7 +146,7 @@ def preflight(record, minimum, density):
         lang = (record.get("lang") or "und").lower().split("-")[0].split("_")[0]
         if lang not in SUPPORTED:
             return None, response([], "unsupported", body.units)
-        if body.units * round(density * 100) // 100 < 2:
+        if not adaptive and body.units * round(density * 100) // 100 < 2:
             return None, response([], "budget", body.units)
         return body, None
     except (AttributeError, KeyError, TypeError, ValueError, IndexError):
