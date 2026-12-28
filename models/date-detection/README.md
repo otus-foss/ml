@@ -1,7 +1,7 @@
 # Date model
 
 These tools make the model that Otus Mail uses to say what a marked day in a mail is for: None, Due,
-Event, Renewal or TrialEnd. [The date model](../../docs/date-model.md) says what the app does with it.
+Event, Renewal or TrialEnd. [The date model](https://github.com/otus-foss/mail/blob/main/docs/date-model.md) says what the app does with it.
 
 ## Setup
 
@@ -17,7 +17,7 @@ work/
 ```
 
 ```sh
-TOOLS=/path/to/mail/tools/date-model
+TOOLS=/path/to/ml/models/date-detection
 python3.12 -m venv ../venv && . ../venv/bin/activate
 pip install -r "$TOOLS/requirements.txt"
 ```
@@ -63,11 +63,11 @@ is the day it arrived and `S:` the subject. `F: list` is for a mailing list, and
 time zone than `Europe/Zurich`. HTML follows a line `~~~html`.
 
 The app's own code finds and marks the days, so what the model learns from is what it gets later. Run
-this in the root of the repository, with full paths. It writes a `.jsonl` file beside each `.txt`.
+this from the same words directory with absolute data paths. It writes a `.jsonl` file beside each `.txt`.
 
 ```sh
 DATE_MAILS=/work/data/new.txt,/work/data/old.txt,/work/data/valid.txt \
-  ./gradlew :shared:testAndroidHostTest --tests '*DateModelStepsTest.markMails' --rerun
+  "$TOOLS/../../../mail/gradlew" -p "$TOOLS/../../../mail" :shared:testAndroidHostTest --tests '*DateModelStepsTest.markMails' --rerun
 ```
 
 Mails from a file whose name starts with `old` count less in training (`--old-weight`).
@@ -106,7 +106,7 @@ app does, so a remaining gap points to a mistake in one of the two.
 
 ```sh
 DATE_MODEL=/work/out/model.bin DATE_MAILS=/work/data/valid.jsonl \
-  ./gradlew :shared:testAndroidHostTest --tests '*DateModelStepsTest.judgePassages' --rerun
+  "$TOOLS/../../../mail/gradlew" -p "$TOOLS/../../../mail" :shared:testAndroidHostTest --tests '*DateModelStepsTest.judgePassages' --rerun
 BYTES=1 python "$TOOLS/check.py" ../out/model.pt ../out/model.bin ../data/valid.jsonl ../data/valid.judged
 ```
 
@@ -117,21 +117,7 @@ the dates the app shows for each mail beside those it should show.
 
 ## Publishing a model
 
-Each model is a release of this repository, tagged `date-model-<version>`. The app downloads it from
-there, so a published one never changes. A new one takes the next number.
-
-1. Name the exported file `date-model-<version>.bin`, and zip `new.txt`, `old.txt` and `valid.txt` as
-   `date-model-<version>-mails.zip`.
-2. Publish both with the licence of the base model. `--prerelease` keeps the model from becoming the
-   repository's "Latest" release. The [nightly job](../../docs/nightly.md) and the app's updater skip
-   it.
-
-   ```sh
-   gh release create date-model-1 date-model-1.bin date-model-1-mails.zip \
-     LICENSES/MIT-multilingual-e5-small.txt --prerelease --title "Date model 1" \
-     --notes "The model behind Find more dates, made from multilingual-e5-small (MIT), and the made-up mail it learned from."
-   ```
-3. Put its version, address, size and SHA-256 in `PublishedModel.kt`, and its results below.
+Follow the [signed release instructions](../../releases/README.md). Version 1 remains in Mail.
 
 ## Results
 
