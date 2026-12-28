@@ -1,0 +1,113 @@
+# margin +c- long pair
+I had these two reminders in the margin.\n\n{a}\n{b}\n\nI put a tick beside "{q}" after we finished it together. That leaves "{p}" for you.
+Am Rand standen bei mir diese beiden Erinnerungen.\n\n{a}\n{b}\n\nBei „{q}“ habe ich einen Haken gemacht, als wir damit fertig waren. Für dich bleibt „{p}“.
+J'avais ces deux rappels dans la marge.\n\n{a}\n{b}\n\nJ'ai coché « {q} » quand on a eu fini de s'en occuper ensemble. Il te reste « {p} ».
+A margine avevo questi due promemoria.\n\n{a}\n{b}\n\nHo messo la spunta a «{q}» quando abbiamo finito di occuparcene insieme. A te resta «{p}».
+
+# call-back +w- long pair
+One correction before you start. We dropped the part headed "{q}" on the phone. The other request still stands.\n\n{x}\n{a}\n\n{y}\n{b}
+Eine Korrektur, bevor du anfängst. Den Punkt „{q}“ haben wir am Telefon gestrichen. Die andere Bitte gilt weiterhin.\n\n{x}\n{a}\n\n{y}\n{b}
+Une précision avant que tu commences. Au téléphone on a laissé tomber la partie « {q} ». L'autre demande tient toujours.\n\n{x}\n{a}\n\n{y}\n{b}
+Una correzione prima che inizi. Al telefono abbiamo tolto la parte «{q}». L'altra richiesta resta valida.\n\n{x}\n{a}\n\n{y}\n{b}
+
+# crossed +ww long pair
+The first estimate included this note. {f} That information is out of date and the office has withdrawn it.\n\n{a}\n{b}\n\nOf those two requests, only the {keep} still applies. I take the {drop} back.
+In der ersten Auskunft stand noch dieser Hinweis. {f} Diese Angabe ist überholt und das Büro hat sie zurückgenommen.\n\n{a}\n{b}\n\nVon diesen beiden Bitten gilt nur noch die {keep}. Die {drop} nehme ich zurück.
+La première réponse comportait cette mention. {f} Ce renseignement est périmé et le bureau l'a retiré.\n\n{a}\n{b}\n\nDe ces deux demandes, seule la {keep} tient encore. Je retire la {drop}.
+La prima risposta conteneva questa nota. {f} L'informazione è superata e l'ufficio l'ha ritirata.\n\n{a}\n{b}\n\nDi queste due richieste resta valida solo la {keep}. Ritiro la {drop}.
+
+# notebook +c+ long pair
+Here's the latest word from the office. {f}\n\nMy notebook still has both lines under your name.\n\n1. {a}\n2. {b}\n\nI checked with the group. We've already taken care of the {drop} one. The {keep} one is yours.
+Das ist die aktuelle Auskunft aus dem Büro. {f}\n\nIn meinem Heft stehen noch beide Zeilen unter deinem Namen.\n\n1. {a}\n2. {b}\n\nIch habe in der Gruppe nachgefragt. Die {drop} Aufgabe haben wir schon erledigt. Die {keep} liegt bei dir.
+Voici les dernières nouvelles du bureau. {f}\n\nDans mon carnet les deux lignes figurent encore sous ton nom.\n\n1. {a}\n2. {b}\n\nJ'ai vérifié avec le groupe. On s'est déjà occupés de la {drop} demande. La {keep} est pour toi.
+Ecco l'ultimo aggiornamento dell'ufficio. {f}\n\nNel mio quaderno sotto il tuo nome ci sono ancora due righe.\n\n1. {a}\n2. {b}\n\nHo sentito il gruppo. Abbiamo già provveduto alla {drop} richiesta. La {keep} spetta a te.
+
+# telephone +w- short pair
+{a} {b}\n\nQuick update from the call. I only need your help with "{p}" now. Forget the other one.
+{a} {b}\n\nNachtrag zum Anruf. Ich brauche deine Hilfe nur noch bei „{p}“. Das andere hat sich erledigt.
+{a} {b}\n\nAprès le coup de fil je n'ai plus besoin de ton aide que pour « {p} ». Laisse tomber le reste.
+{a} {b}\n\nDopo la telefonata mi serve il tuo aiuto solo per «{p}». Lascia perdere il resto.
+
+# list +c- short pair
+The {drop} of these two jobs is done. Could you handle the {keep}?\n\n{a}\n{b}
+Die {drop} der beiden Aufgaben ist erledigt. Übernimmst du die {keep}?\n\n{a}\n{b}
+La {drop} de ces deux tâches est faite. Tu peux t'occuper de la {keep} ?\n\n{a}\n{b}
+La {drop} di queste due cose è fatta. Puoi occuparti della {keep}?\n\n{a}\n{b}
+
+# summary cw+ long
+The booking desk confirmed one detail this morning. {f}\n\nFor reference, we had two other things on the list.\n\n{a} We did this together yesterday.\n\n{b} The group decided against this one and took it off the list.
+Das Buchungsbüro hat heute Morgen ein Detail bestätigt. {f}\n\nZur Erinnerung, wir hatten noch zwei weitere Punkte auf der Liste.\n\n{a} Das haben wir gestern zusammen erledigt.\n\n{b} Dagegen hat sich die Gruppe entschieden und den Punkt gestrichen.
+Le bureau a confirmé un détail ce matin. {f}\n\nPour mémoire, on avait deux autres points sur la liste.\n\n{a} On l'a fait ensemble hier.\n\n{b} Le groupe a décidé d'y renoncer et a retiré cette demande.
+Stamattina l'ufficio ha confermato un dettaglio. {f}\n\nAvevamo altre due cose in elenco, se ricordi.\n\n{a} Lo abbiamo fatto insieme ieri.\n\n{b} Il gruppo ha deciso di rinunciarci e ha tolto la voce dall'elenco.
+
+# favour +-- long
+I can take care of the rest myself. There is one thing I could use your help with.\n\n{a}
+Um den Rest kümmere ich mich selbst. Bei einer Sache könnte ich deine Hilfe gebrauchen.\n\n{a}
+Je peux m'occuper du reste. Il y a une chose pour laquelle j'aurais besoin de ton aide.\n\n{a}
+Al resto penso io. C'è una cosa per cui mi farebbe comodo il tuo aiuto.\n\n{a}
+
+# diary -++ long
+I marked this in my diary after the call. {f}\n\nI also have a favour to ask. {b}
+Das habe ich mir nach dem Anruf in den Kalender geschrieben. {f}\n\nEine Bitte habe ich noch. {b}
+J'ai noté ceci dans mon agenda après l'appel. {f}\n\nJ'ai aussi un service à te demander. {b}
+Ho segnato questo in agenda dopo la telefonata. {f}\n\nAvrei anche un favore da chiederti. {b}
+
+# neighbours i+- long
+I copied one line from the wrong column. This one belongs to someone else in our group.\n\n{a}\n\nThis is the line under your name.\n\n{b}
+Eine Zeile habe ich aus der falschen Spalte kopiert. Sie ist für jemand anderen aus unserer Gruppe bestimmt.\n\n{a}\n\nUnter deinem Namen steht diese Zeile.\n\n{b}
+J'ai recopié une ligne de la mauvaise colonne. Elle concerne une autre personne du groupe.\n\n{a}\n\nVoici la ligne qui figure sous ton nom.\n\n{b}
+Ho copiato una riga dalla colonna sbagliata. Questa spetta a un'altra persona del gruppo.\n\n{a}\n\nSotto il tuo nome c'è questa riga.\n\n{b}
+
+# pencilled +?- long
+We agreed you would handle this part. {a}\n\nI also found the following in pencil. {b} Nobody remembers whether we agreed to that or just considered it.
+Für diesen Teil haben wir dich fest eingeplant. {a}\n\nMit Bleistift stand noch Folgendes daneben. {b} Niemand weiß mehr, ob wir das beschlossen oder nur überlegt haben.
+On s'est mis d'accord pour que tu t'occupes de cette partie. {a}\n\nJ'ai aussi trouvé cette note au crayon. {b} Personne ne se rappelle si on l'avait décidé ou seulement envisagé.
+Ci siamo messi d'accordo che questa parte spetta a te. {a}\n\nHo trovato anche questo appunto a matita. {b} Nessuno ricorda se fosse una decisione o solo un'idea.
+
+# off-list cw- long
+You asked what happened to the two reminders on the back page.\n\n{a}\nWe finished this at the desk together.\n\n{b}\nI withdrew this request after talking to the others. Nothing left for you here.
+Du hattest nach den beiden Erinnerungen auf der Rückseite gefragt.\n\n{a}\nDas haben wir zusammen am Schalter erledigt.\n\n{b}\nDiese Bitte habe ich nach Rücksprache mit den anderen zurückgezogen. Für dich ist hier nichts mehr offen.
+Tu voulais savoir ce qu'étaient devenus les deux rappels au dos.\n\n{a}\nOn a réglé ça ensemble au guichet.\n\n{b}\nJ'ai retiré cette demande après en avoir parlé aux autres. Il ne te reste rien à faire.
+Mi chiedevi che fine avessero fatto i due promemoria sul retro.\n\n{a}\nLo abbiamo sistemato insieme allo sportello.\n\n{b}\nHo ritirato questa richiesta dopo averne parlato con gli altri. Per te non resta nulla da fare.
+
+# uncertain ??- long
+Two suggestions came up in the discussion.\n\n{a}\n{b}\n\nWe never settled whether either one made sense for our trip. I can't tell from the notes who they were meant for either.
+Im Gespräch kamen zwei Vorschläge auf.\n\n{a}\n{b}\n\nWir haben nie geklärt, ob einer davon für unsere Reise sinnvoll ist. Aus den Notizen geht auch nicht hervor, für wen die Vorschläge gedacht waren.
+Deux suggestions sont sorties de la discussion.\n\n{a}\n{b}\n\nOn n'a jamais tranché sur leur intérêt pour notre voyage. Les notes ne permettent pas non plus de savoir à qui elles s'adressaient.
+Durante la discussione sono emerse due proposte.\n\n{a}\n{b}\n\nNon abbiamo mai deciso se una delle due avesse senso per il nostro viaggio. Dagli appunti non si capisce neanche a chi fossero rivolte.
+
+# official --+ long
+The travel office has now answered the question we left open. {f} I have added that to the copy of the itinerary we keep in the folder.
+Auf unsere offene Frage hat das Reisebüro jetzt geantwortet. {f} Das habe ich in das Exemplar des Reiseplans eingetragen, das wir in der Mappe aufbewahren.
+L'agence vient de répondre à la question restée en suspens. {f} J'ai ajouté ce renseignement à l'exemplaire du programme qu'on garde dans le dossier.
+L'agenzia ha risposto alla domanda che avevamo lasciato in sospeso. {f} Ho aggiunto il dettaglio alla copia del programma che teniamo nella cartella.
+
+# both ++- short
+Could you take both of these off my hands?\n\n{a}\n{b}
+Kannst du mir beides abnehmen?\n\n{a}\n{b}
+Tu peux t'occuper des deux à ma place ?\n\n{a}\n{b}
+Puoi occuparti tu di entrambe le cose?\n\n{a}\n{b}
+
+# corrected +w+ short
+{b} Actually, scratch that. {a}\n\nThe office also confirmed this. {f}
+{b} Nein, das streich bitte wieder. {a}\n\nDas Büro hat noch etwas bestätigt. {f}
+{b} En fait, oublie ça. {a}\n\nLe bureau a aussi confirmé ceci. {f}
+{b} Anzi, lascia perdere. {a}\n\nL'ufficio ha anche confermato questo. {f}
+
+# cancelled www short
+Here is the original note I sent you.\n\n{f}\n{a}\n{b}\n\nThe office has since withdrawn that version in full. None of those lines apply now.
+Das war meine ursprüngliche Nachricht an dich.\n\n{f}\n{a}\n{b}\n\nDas Büro hat diese Fassung inzwischen vollständig zurückgezogen. Davon gilt nichts mehr.
+Voici la note que je t'avais envoyée.\n\n{f}\n{a}\n{b}\n\nLe bureau a depuis retiré cette version en entier. Plus rien de tout ça ne s'applique.
+Questo era il messaggio che ti avevo mandato.\n\n{f}\n{a}\n{b}\n\nNel frattempo l'ufficio ha ritirato questa versione per intero. Nessuna di queste indicazioni è più valida.
+
+# misplaced -ii short
+That page was for a different group. Neither line concerns our booking.\n\n{b}\n{f}
+Die Seite war für eine andere Gruppe bestimmt. Keine der beiden Zeilen betrifft unsere Buchung.\n\n{b}\n{f}
+Cette page était destinée à un autre groupe. Aucune des deux lignes ne concerne notre réservation.\n\n{b}\n{f}
+Quella pagina era per un altro gruppo. Nessuna delle due righe riguarda la nostra prenotazione.\n\n{b}\n{f}
+
+# brief -+- short
+{b}
+{b}
+{b}
+{b}

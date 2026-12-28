@@ -1,0 +1,149 @@
+# minutes aw wa
+I made two notes during the handover.^1. {A}.^2. {B}.~{h} {d}~{p} {q}~I just got off the phone with the team. We dropped [item two/item one]. The other one is still yours.
+Bei der Übergabe habe ich zwei Punkte mitgeschrieben.^1. {A}.^2. {B}.~{h} {d}~{p} {q}~Ich habe gerade mit dem Team telefoniert. Wir haben [Punkt zwei/Punkt eins] gestrichen. Der andere bleibt bei dir.
+J'ai noté deux points pendant la passation.^1. {A}.^2. {B}.~{h} {d}~{p} {q}~Je viens d'avoir l'équipe au téléphone. On a supprimé [le deuxième point/le premier point]. L'autre reste pour toi.
+Al passaggio di consegne ho segnato due punti.^1. {A}.^2. {B}.~{h} {d}~{p} {q}~Ho appena sentito il gruppo al telefono. Abbiamo tolto [il secondo punto/il primo punto]. L'altro resta a te.
+
+# done ca ac
+{h} My list still says "{A}" and "{B}". I've taken care of the [first/second] one. The other one's yours.
+{h} Auf meiner Liste steht noch "{A}" und "{B}". Den [ersten/zweiten] Punkt habe ich erledigt. Der andere ist für dich noch offen.
+{h} J'ai encore sur ma liste « {A} » et « {B} ». J'ai réglé [le premier/le deuxième] point. Il te reste l'autre.
+{h} Sulla mia lista ci sono ancora "{A}" e "{B}". Ho chiuso [il primo/il secondo] punto. A te resta l'altro.
+
+# notebook wa aw
+{h} {d}~I copied these from my notebook.^In pencil I had "{A}".^In ink I had "{B}".~I checked with the person who led the session. The line in [ink/pencil] replaces the other one.
+{h} {d}~Das steht so in meinem Notizbuch.^Mit Bleistift habe ich "{A}" geschrieben.^Mit Kuli steht da "{B}".~Ich habe bei der Leitung nachgefragt. Es gilt nur die Zeile [mit Kuli/mit Bleistift].
+{h} {d}~J'ai recopié mes notes.^Au crayon, j'avais écrit « {A} ».^Au stylo, « {B} ».~J'ai vérifié avec la personne qui menait la séance. La ligne [au stylo/au crayon] remplace l'autre.
+{h} {d}~Ho ricopiato gli appunti.^A matita avevo scritto "{A}".^A penna avevo scritto "{B}".~Ho chiesto a chi ha condotto la riunione. La riga [a penna/a matita] sostituisce l'altra.
+
+# pending au ua
+We talked about two changes. The morning note reads "{A}". The afternoon note reads "{B}".~{h} {d}~{p}~{q}~Only the [morning/afternoon] request has the go-ahead. Nobody has decided whether the other belongs in this round.
+Wir hatten zwei Änderungen besprochen. In der Vormittagsnotiz steht "{A}". Am Nachmittag kam "{B}" dazu.~{h} {d}~{p}~{q}~Nur der Auftrag vom [Vormittag/Nachmittag] ist freigegeben. Beim anderen ist noch offen, ob er in diese Runde gehört.
+On a parlé de deux changements. La note du matin dit « {A} ». Celle de l'après-midi dit « {B} ».~{h} {d}~{p}~{q}~Seule la demande [du matin/de l'après-midi] a le feu vert. Pour l'autre, on se demande encore si elle entre dans cette série.
+Abbiamo discusso due modifiche. La nota del mattino dice "{A}". Quella del pomeriggio dice "{B}".~{h} {d}~{p}~{q}~Solo la richiesta [del mattino/del pomeriggio] ha il via libera. Per l'altra è ancora da decidere se rientra in questo giro.
+
+# erratum aw wa
+{h} I mixed up the two lines. Here's the correction.~[Still needed/Cancelled]^{U}.~[Cancelled/Still needed]^{V}.
+{h} Ich habe die beiden Zeilen verwechselt. Hier die Korrektur.~[Noch offen/Gestrichen]^{U}.~[Gestrichen/Noch offen]^{V}.
+{h} J'ai inversé les deux lignes. Voici la correction.~[À faire/Annulé]^{U}.~[Annulé/À faire]^{V}.
+{h} Ho invertito le due righe. Ecco la correzione.~[Da fare/Annullato]^{U}.~[Annullato/Da fare]^{V}.
+
+# closure cw wc
+{h} {d}~The board is a day behind. It still shows "{A}" and "{B}" under your name. We finished the [first/second] job and called off the [second/first]. That clears your list.
+{h} {d}~Die Tafel ist noch auf dem Stand von gestern. Unter deinem Namen stehen noch "{A}" und "{B}". Den [ersten/zweiten] Auftrag haben wir erledigt und den [zweiten/ersten] gestrichen. Damit ist deine Liste leer.
+{h} {d}~Le tableau date d'hier. Sous ton nom il y a encore « {A} » et « {B} ». On a fini [le premier/le second] et annulé [le second/le premier]. Tu n'as plus rien en attente.
+{h} {d}~La lavagna è ferma a ieri. Sotto il tuo nome si leggono ancora "{A}" e "{B}". Abbiamo finito [il primo/il secondo] lavoro e annullato [il secondo/il primo]. La tua lista è vuota.
+
+# sample ia ai
+{h} {d}~I found the source of the mix-up in the form we used. The left column says "{A}". The right column says "{B}". The form drops the headings when I print it.~{p}~The [left/right] column is a worked example. The [right/left] column is your assignment.~{q}
+{h} {d}~Jetzt weiß ich, woher das Missverständnis kommt. Im Formular steht links "{A}". Rechts steht "{B}". Beim Drucken fehlen die Spaltenüberschriften.~{p}~[Links/Rechts] steht ein ausgefülltes Beispiel. [Rechts/Links] steht dein Auftrag.~{q}
+{h} {d}~J'ai trouvé la source de la confusion dans le formulaire. À gauche il y a « {A} ». À droite il y a « {B} ». Les en-têtes disparaissent à l'impression.~{p}~La colonne de [gauche/droite] donne un exemple. Celle de [droite/gauche] contient ta mission.~{q}
+{h} {d}~Ho capito da dove nasce l'equivoco. Nel modulo a sinistra c'è scritto "{A}". A destra c'è scritto "{B}". Quando stampo il modulo spariscono le intestazioni.~{p}~La colonna di [sinistra/destra] contiene un esempio. Quella di [destra/sinistra] contiene il tuo incarico.~{q}
+
+# margins aw wa
+{h} {d}~[This part still stands/I take this part back]. "{U}."~{p} {q}~As for the note I left in the margin, [I've crossed it out/it still stands]. "{V}."
+{h} {d}~[Dieser Teil gilt noch/Diesen Teil nehme ich zurück]. "{U}."~{p} {q}~Den Hinweis am Rand habe ich [gestrichen/stehen lassen]. "{V}."
+{h} {d}~[Ce point tient toujours/Je retire ce point]. "{U}."~{p} {q}~Quant à ma note dans la marge, [je la retire/elle tient toujours]. "{V}."
+{h} {d}~[Questo punto resta valido/Ritiro questo punto]. "{U}."~{p} {q}~Quanto alla mia nota a margine, [la ritiro/resta valida]. "{V}."
+
+# call wa aw
+{h} Thanks for calling. "{U}" was the [old/new] request. "{V}" was the [new/old] one. Only the new one applies.
+{h} Im Gespräch haben wir das geklärt. "{U}" war der [alte/neue] Auftrag. "{V}" war der [neue/alte]. Nur der neue gilt.
+{h} On a tranché au téléphone. « {U} » était [l'ancienne/la nouvelle] demande. « {V} » était [la nouvelle/l'ancienne]. Seule la nouvelle compte.
+{h} Abbiamo chiarito al telefono. "{U}" era la [vecchia/nuova] richiesta. "{V}" era quella [nuova/vecchia]. Vale solo quella nuova.
+
+# recall aa ww
+My last message was about the whole job. The smaller changes on your sheet got caught up in it by mistake.~I've [reinstated/withdrawn] both of these requests.^• {A}.^• {B}.~{h} {d}~{p} {q}
+Meine letzte Nachricht bezog sich auf den ganzen Auftrag. Dabei sind die kleinen Änderungen auf deinem Blatt versehentlich mit hineingerutscht.~Ich habe beide Punkte auf deiner Liste [wieder aufgenommen/zurückgezogen].^• {A}.^• {B}.~{h} {d}~{p} {q}
+Mon dernier message concernait la commande entière. J'y ai inclus par erreur les petites retouches de ta fiche.~J'ai [rétabli/retiré] les deux demandes de ta liste.^• {A}.^• {B}.~{h} {d}~{p} {q}
+L'ultimo messaggio riguardava l'intero lavoro. Per sbaglio ho incluso anche le piccole modifiche sulla tua scheda.~Ho [ripristinato/ritirato] entrambe le richieste della tua lista.^• {A}.^• {B}.~{h} {d}~{p} {q}
+
+# handoff ca ac
+{h} {d}~The sheet we shared yesterday had one line for each shift. The early shift had "{A}". The late shift had "{B}".~{p}~{q}~I spoke to both crews. The [early/late] shift has finished its part. We're counting on you for the [late/early] shift's part.
+{h} {d}~Auf dem Blatt von gestern stand eine Zeile pro Schicht. Für die Frühschicht stand da "{A}", für die Spätschicht "{B}".~{p}~{q}~Ich habe mit beiden Schichten gesprochen. Die [Frühschicht/Spätschicht] ist fertig. Den Teil der [Spätschicht/Frühschicht] übernimmst du.
+{h} {d}~La fiche d'hier avait une ligne par équipe. Pour le matin on lisait « {A} ». Pour le soir on lisait « {B} ».~{p}~{q}~J'ai joint les deux équipes. Celle [du matin/du soir] a fini sa part. On compte sur toi pour celle [du soir/du matin].
+{h} {d}~Sulla scheda di ieri c'era una riga per turno. Per il mattino c'era scritto "{A}". Per la sera c'era scritto "{B}".~{p}~{q}~Ho sentito entrambe le squadre. Il turno [del mattino/della sera] ha finito la sua parte. Contiamo su di te per quella [della sera/del mattino].
+
+# duplicate aa cc
+I checked the duplicate entries. Both of the following belong under [your open jobs/the jobs I finished yesterday].^{A}.^{B}.~{h} {d}~{p}~{q}
+Ich habe die doppelten Einträge geprüft. Beide Punkte gehören auf die Liste [deiner offenen Aufgaben/meiner gestern erledigten Aufgaben].^{A}.^{B}.~{h} {d}~{p}~{q}
+J'ai vérifié les doublons. Ces deux points vont dans la liste [de tes tâches en cours/des tâches que j'ai terminées hier].^{A}.^{B}.~{h} {d}~{p}~{q}
+Ho controllato i doppioni. Entrambi i punti vanno nella lista [delle tue attività aperte/dei lavori che ho finito ieri].^{A}.^{B}.~{h} {d}~{p}~{q}
+
+# reversal ww aa
+{A}. {B}.~{h}~After our call the team [cancelled both requests/confirmed both requests].
+{A}. {B}.~{h}~Nach unserem Gespräch hat das Team beide Aufträge [abgesagt/bestätigt].
+{A}. {B}.~{h}~Après notre appel, l'équipe a [annulé les deux demandes/confirmé les deux demandes].
+{A}. {B}.~{h}~Dopo la telefonata il gruppo ha [annullato entrambe le richieste/confermato entrambe le richieste].
+
+# budget ua au
+{h} {d}~We had enough money left for one job. The other depends on extra funding. I put them under the wrong headings in the copy I sent around.~{p} {q}~Here's the corrected list.^[Still awaiting a decision/Approved for you]^"{A}."~[Approved for you/Still awaiting a decision]^"{B}."
+{h} {d}~Das Geld hat für einen Auftrag gereicht. Für den anderen fehlen noch die Mittel. In der Fassung für die Runde habe ich die Überschriften vertauscht.~{p} {q}~Hier ist die korrigierte Liste.^[Entscheidung noch offen/Für dich freigegeben]^"{A}."~[Für dich freigegeben/Entscheidung noch offen]^"{B}."
+{h} {d}~On avait de quoi financer une demande. L'autre dépend encore d'une rallonge. Dans la copie envoyée au groupe, j'ai inversé les rubriques.~{p} {q}~Voici la liste corrigée.^[En attente de décision/Validé pour toi]^« {A}. »~[Validé pour toi/En attente de décision]^« {B}. »
+{h} {d}~Ci sono soldi per un solo lavoro. Per l'altro stiamo aspettando altri fondi. Nella copia che ho mandato al gruppo ho invertito i titoli.~{p} {q}~Ecco la lista corretta.^[In attesa di una decisione/Approvato per te]^"{A}."~[Approvato per te/In attesa di una decisione]^"{B}."
+
+# slip aw wa
+{h}~{d}~A slip fell out when I opened the folder. It says "{U}". On the back of the cover I found "{V}".~{p} {q}~The dates are hard to read in the scan. I checked the paper copy. The [slip/cover] carries the final instruction and replaces the one on the [cover/slip].
+{h}~{d}~Beim Öffnen der Mappe fiel ein Zettel heraus. Darauf steht "{U}". Auf dem Umschlag steht "{V}".~{p} {q}~Im Scan sind die Daten schwer zu lesen. Ich habe im Original nachgesehen. Die Anweisung auf dem [Zettel/Umschlag] ersetzt die auf dem [Umschlag/Zettel].
+{h}~{d}~Un feuillet est tombé du dossier. Il dit « {U} ». Sur la couverture j'ai trouvé « {V} ».~{p} {q}~Les dates sont peu lisibles sur le scan. J'ai vérifié sur papier. La consigne [du feuillet/de la couverture] remplace celle [de la couverture/du feuillet].
+{h}~{d}~Quando ho aperto la cartella è caduto un foglietto. Dice "{U}". Sulla copertina ho trovato "{V}".~{p} {q}~Nella scansione le date si leggono male. Ho controllato sulla carta. L'istruzione [sul foglietto/sulla copertina] sostituisce quella [sulla copertina/sul foglietto].
+
+# correction wa aw
+{h} One correction to my notes.^[Before/After] the correction^{F}.^[After/Before] the correction^{G}.
+{h} Eine Angabe muss ich berichtigen.^[Vor/Nach] der Korrektur^{F}.^[Nach/Vor] der Korrektur^{G}.
+{h} Une seule précision à corriger.^[Avant/Après] correction^{F}.^[Après/Avant] correction^{G}.
+{h} Devo correggere un solo dato.^[Prima/Dopo] la correzione^{F}.^[Dopo/Prima] la correzione^{G}.
+
+# versions wa aw
+Only one line changed between the two copies. The copy on my desk says "{F}". The one in the shared folder says "{G}".~{h} {d}~{p}~{q}~I checked the initials on the last page. The copy [in the shared folder/on my desk] is the signed revision. The other one predates the correction.
+Die beiden Fassungen unterscheiden sich nur in einer Zeile. In der Fassung auf meinem Tisch steht "{F}". Im gemeinsamen Ordner steht "{G}".~{h} {d}~{p}~{q}~Ich habe das Kürzel auf der letzten Seite geprüft. Die Fassung [im gemeinsamen Ordner/auf meinem Tisch] ist die unterschriebene Änderung. Die andere stammt aus der Zeit vor der Korrektur.
+Une seule ligne a changé entre les deux copies. Sur mon bureau je lis « {F} ». Dans le dossier partagé je lis « {G} ».~{h} {d}~{p}~{q}~J'ai vérifié les initiales en dernière page. La version [du dossier partagé/de mon bureau] porte la signature qui valide la modification. L'autre date d'avant la correction.
+Fra le due copie cambia una sola riga. Nella copia sulla scrivania leggo "{F}". In quella nella cartella condivisa leggo "{G}".~{h} {d}~{p}~{q}~Ho controllato le iniziali sull'ultima pagina. La copia [nella cartella condivisa/sulla scrivania] è la revisione firmata. L'altra risale a prima della correzione.
+
+# order aw wa
+{h}~{d}~{p} {q}~A correction came through while I was writing. I've put the two versions below, [newest/oldest] first. The later one replaces the earlier one in full.~{F}.^{G}.
+{h}~{d}~{p} {q}~Während ich das schrieb, kam eine Korrektur. Unten stehen beide Fassungen, die [neuere/ältere] zuerst. Die neuere ersetzt die ältere vollständig.~{F}.^{G}.
+{h}~{d}~{p} {q}~Une correction est arrivée pendant que j'écrivais. Voici les deux versions, la plus [récente/ancienne] en premier. La nouvelle remplace entièrement l'ancienne.~{F}.^{G}.
+{h}~{d}~{p} {q}~Mentre scrivevo è arrivata una correzione. Riporto le due versioni a partire dalla più [recente/vecchia]. La nuova sostituisce per intero la vecchia.~{F}.^{G}.
+
+# example ia ai
+{h} {d}~A note about the two tabs in the spreadsheet. The green tab says "{F}".~{p}~The grey tab says "{G}".~{q}~I had the tabs mixed up in my reply. [Green/Grey] is the sample that came with the sheet. [Grey/Green] has the details for this job.
+{h} {d}~Noch etwas zu den beiden Tabellenblättern. Auf dem grünen Blatt steht "{F}".~{p}~Auf dem grauen Blatt steht "{G}".~{q}~In meiner Antwort habe ich die beiden verwechselt. [Grün/Grau] ist das mitgelieferte Beispiel. [Grau/Grün] enthält die Angabe für diesen Auftrag.
+{h} {d}~Un mot sur les deux onglets du tableau. Dans l'onglet vert on lit « {F} ».~{p}~Dans l'onglet gris on lit « {G} ».~{q}~J'ai confondu les onglets dans ma réponse. Le [vert/gris] est le modèle fourni avec le tableau. Le [gris/vert] donne la valeur pour ce travail.
+{h} {d}~Due parole sulle schede del foglio di calcolo. Nella scheda verde c'è scritto "{F}".~{p}~Nella scheda grigia c'è scritto "{G}".~{q}~Nella risposta ho confuso le schede. Quella [verde/grigia] è l'esempio fornito con il foglio. Quella [grigia/verde] riporta il dato per questo lavoro.
+
+# unresolved uu ww
+{h} One sheet says "{F}". Another says "{G}". [I can't tell which one applies yet./We've ruled out both versions.]
+{h} Auf einem Blatt steht "{F}". Auf dem anderen steht "{G}". [Ich weiß noch nicht, was davon gilt./Wir haben beide Fassungen verworfen.]
+{h} Une fiche dit « {F} ». L'autre dit « {G} ». [J'ignore encore laquelle fait foi./On a écarté les deux versions.]
+{h} Una scheda dice "{F}". L'altra dice "{G}". [Non so ancora quale sia quella valida./Abbiamo scartato entrambe le versioni.]
+
+# keep awa waa
+The two items I gave you were "{A}" and "{B}". We only need the [first/second] one now. I've taken the other off your list.~{h} {d}~{p} {q}~I left one detail out of my notes. {F}.
+Die beiden Aufträge für dich waren "{A}" und "{B}". Wir brauchen jetzt nur noch den [ersten/zweiten]. Den anderen habe ich von deiner Liste genommen.~{h} {d}~{p} {q}~Eine Angabe fehlte in meinen Notizen. {F}.
+Les deux consignes que je t'avais données étaient « {A} » et « {B} ». Seule la [première/seconde] reste nécessaire. J'ai retiré l'autre de ta liste.~{h} {d}~{p} {q}~J'ai oublié un détail dans mes notes. {F}.
+Le due istruzioni che ti avevo dato erano "{A}" e "{B}". Ora serve solo la [prima/seconda]. Ho tolto l'altra dalla tua lista.~{h} {d}~{p} {q}~Nei miei appunti mancava un dato. {F}.
+
+# late waa awa
+{h} {d}~[My notes still show the old entry/This is the corrected entry]. "{F}."~{p}~[This is the corrected entry/My notes still show the old entry]. "{G}."~{q}~One thing for you before I forget. {A}.
+{h} {d}~[In meinen Notizen steht noch der alte Eintrag/Hier ist der korrigierte Eintrag]. "{F}."~{p}~[Hier ist der korrigierte Eintrag/In meinen Notizen steht noch der alte Eintrag]. "{G}."~{q}~Eine Bitte noch, bevor ich es vergesse. {A}.
+{h} {d}~[Mes notes reprennent l'ancienne mention/Voici la mention corrigée]. « {F}. »~{p}~[Voici la mention corrigée/Mes notes reprennent l'ancienne mention]. « {G}. »~{q}~Une dernière demande avant que j'oublie. {A}.
+{h} {d}~[Nei miei appunti c'è ancora la vecchia voce/Ecco la voce corretta]. "{F}."~{p}~[Ecco la voce corretta/Nei miei appunti c'è ancora la vecchia voce]. "{G}."~{q}~Un'ultima cosa prima che me ne dimentichi. {A}.
+
+# unchanged aaw awa
+{K}. That part hasn't changed. Only the next entry in the log changed.~{h} {d}~{p} {q}~On Monday it read "{F}". On Tuesday it read "{G}". We [went back to Monday's version/kept Tuesday's revision] when we signed off.
+{K}. Das bleibt so. Nur in der Zeile darunter gibt es eine Änderung.~{h} {d}~{p} {q}~Am Montag stand dort "{F}". Am Dienstag stand dort "{G}". Bei der Freigabe haben wir [wieder die Montagsfassung genommen/die Dienstagsfassung beibehalten].
+{K}. Ce point reste inchangé. Seule la ligne suivante a changé.~{h} {d}~{p} {q}~Lundi on lisait « {F} ». Mardi on lisait « {G} ». À la validation, on a [repris la version de lundi/gardé la révision de mardi].
+{K}. Questo dato resta valido. È cambiata solo la riga sotto.~{h} {d}~{p} {q}~Lunedì c'era scritto "{F}". Martedì c'era scritto "{G}". Al momento di firmare abbiamo [ripreso la versione di lunedì/tenuto la revisione di martedì].
+
+# resolved awc acw
+{h} {d}~There was a separate correction to the specification. {F}.~I checked what happened to the two jobs on the back of the sheet. One said "{A}". The other said "{B}".~{p}~We dropped the [first/second] and finished the [second/first] ourselves.~{q}
+{h} {d}~Davon unabhängig gab es eine Korrektur an den Vorgaben. {F}.~Ich habe die beiden Aufträge auf der Rückseite nachverfolgt. Der eine lautete "{A}". Der andere lautete "{B}".~{p}~Den [ersten/zweiten] haben wir gestrichen und den [zweiten/ersten] selbst erledigt.~{q}
+{h} {d}~Une autre correction concerne le cahier des charges. {F}.~J'ai vérifié ce que sont devenues les deux tâches au dos de la fiche. L'une disait « {A} ». L'autre disait « {B} ».~{p}~On a supprimé la [première/seconde] et terminé la [seconde/première] nous-mêmes.~{q}
+{h} {d}~A parte questo è cambiato un dato nelle specifiche. {F}.~Ho verificato come sono finiti i due incarichi sul retro della scheda. Uno diceva "{A}". L'altro diceva "{B}".~{p}~Abbiamo cancellato [il primo/il secondo] e finito [il secondo/il primo] da soli.~{q}
+
+# swap wa aw
+[I take back the following request/Here's what I need you to do]. "{U}."~{h} {d}~{p}~{q}~[Here's what I need you to do/I take back the following request]. "{V}."
+[Die folgende Bitte ziehe ich zurück/Das brauche ich von dir]. "{U}."~{h} {d}~{p}~{q}~[Das brauche ich von dir/Die folgende Bitte ziehe ich zurück]. "{V}."
+[Je retire la demande qui suit/Voici ce que je te demande]. « {U}. »~{h} {d}~{p}~{q}~[Voici ce que je te demande/Je retire la demande qui suit]. « {V}. »
+[Ritiro la richiesta che segue/Ecco cosa ti chiedo]. "{U}."~{h} {d}~{p}~{q}~[Ecco cosa ti chiedo/Ritiro la richiesta che segue]. "{V}."

@@ -1,0 +1,149 @@
+# tiles
+Keep the footpaths visible below zoom level 12|Compare the two map layers before release|The offline area extends [five/seven] kilometres inland
+Zeige die Fußwege auch unter Zoomstufe 12|Vergleiche vor der Freigabe die beiden Kartenebenen|Das Offlinegebiet reicht [fünf/sieben] Kilometer ins Landesinnere
+Garde les sentiers visibles sous le niveau de zoom 12|Compare les deux couches de la carte avant publication|La carte hors ligne couvre [cinq/sept] kilomètres vers l'intérieur des terres
+Mantieni visibili i sentieri sotto il livello di zoom 12|Confronta i due livelli della carta prima della pubblicazione|La carta offline copre [cinque/sette] chilometri verso l'interno
+
+# offline
+Save the basket before entering the lift|Repeat the order without a discount|The test order costs [12.50/15.20] euros in total
+Speichere den Warenkorb vor dem Einsteigen in den Aufzug|Wiederhole die Bestellung ohne Rabatt|Die Testbestellung kostet insgesamt [12,50/15,20] Euro
+Enregistre le panier avant de prendre l'ascenseur|Refais la commande sans remise|La commande test coûte [12,50/15,20] euros au total
+Salva il carrello prima di entrare in ascensore|Ripeti l'ordine senza sconto|L'ordine di prova costa in tutto [12,50/15,20] euro
+
+# search
+Include the old theatre name in the index|Check the posters against the printed programme|The catalogue starts with the [1926/1928] season
+Nimm den alten Theaternamen in den Index auf|Vergleiche die Plakate mit dem gedruckten Programm|Der Katalog beginnt mit der Spielzeit [1926/1928]
+Ajoute l'ancien nom du théâtre à l'index|Compare les affiches au programme imprimé|Le catalogue commence avec la saison [1926/1928]
+Aggiungi il vecchio nome del teatro all'indice|Confronta le locandine con il programma stampato|Il catalogo parte dalla stagione [1926/1928]
+
+# receipts
+Test the discount with a whole kilogram|Do not round the unit price on the proof|The test discount is [12/15] percent
+Teste den Rabatt mit einem ganzen Kilo|Runde den Grundpreis auf dem Musterbon nicht|Der Testrabatt beträgt [12/15] Prozent
+Teste la remise sur un kilo entier|N'arrondis pas le prix au kilo sur le ticket test|La remise de test est de [12/15] pour cent
+Prova lo sconto su un chilo intero|Non arrotondare il prezzo al chilo sulla prova|Lo sconto di prova è del [12/15] per cento
+
+# screenreader
+Record the announcements in French|Repeat the test with a direct train|The test trip leaves at [07:10/07:50] on Saturday
+Nimm die Ansagen auf Französisch auf|Wiederhole den Test mit einem direkten Zug|Die Testfahrt startet am Samstag um [07:10/07:50] Uhr
+Enregistre les annonces en français|Refais le test avec un train direct|Le départ du trajet test est fixé à [7 h 10/7 h 50] samedi
+Registra gli annunci in francese|Ripeti la prova con un treno diretto|Il viaggio di prova parte sabato alle [7:10/7:50]
+
+# voice
+Cut the pause only if the answer still makes sense|Send a mono mix to the producer|The producer needs [20/30] seconds of harbour sound
+Kürze die Pause nur, wenn die Antwort verständlich bleibt|Schick der Produktion eine Monomischung|Die Produktion braucht [20/30] Sekunden Hafengeräusche
+Coupe la pause seulement si la réponse reste claire|Envoie un mixage mono à la production|La production a besoin de [20/30] secondes de son du port
+Taglia la pausa solo se la risposta resta chiara|Invia un missaggio mono alla produzione|Alla produzione servono [20/30] secondi di suono del porto
+
+# subtitles
+Add a dark background behind the opening line|Check the last subtitle from the back row|The screening begins at [18:15/19:15] on Friday
+Hinterlege die erste Zeile dunkel|Prüfe den letzten Untertitel aus der letzten Reihe|Die Vorführung beginnt am Freitag um [18:15/19:15] Uhr
+Ajoute un fond sombre derrière la première ligne|Vérifie le dernier sous-titre depuis le dernier rang|La séance commence vendredi à [18 h 15/19 h 15]
+Aggiungi uno sfondo scuro alla prima riga|Controlla l'ultimo sottotitolo dall'ultima fila|La proiezione inizia venerdì alle [18:15/19:15]
+
+# stopmotion
+Keep the original shadow under the paw|Print a contact sheet in playback order|The window is [11/14] cm across
+Erhalte den ursprünglichen Schatten unter der Pfote|Drucke einen Kontaktbogen in Abspielreihenfolge|Das Fenster ist [11/14] cm breit
+Garde l'ombre d'origine sous la patte|Imprime une planche contact dans l'ordre de lecture|La fenêtre mesure [11/14] cm de large
+Mantieni l'ombra originale sotto la zampa|Stampa i fotogrammi in ordine di proiezione su un foglio|La finestra è larga [11/14] cm
+
+# projection
+Film the opening from the front row|Leave the bottom edge of the cloth loose|The moon first appears in scene [four/five]
+Filme den Anfang aus der ersten Reihe|Lass den Stoff unten lose hängen|Der Mond erscheint erstmals in Szene [vier/fünf]
+Filme l'ouverture depuis le premier rang|Laisse le bas de la toile libre|La lune apparaît pour la première fois dans la scène [quatre/cinq]
+Filma l'apertura dalla prima fila|Lascia libero il bordo inferiore del telo|La luna appare per la prima volta nella scena [quattro/cinque]
+
+# food
+Remove the mint leaf from the thumbnail|Keep the pear stem in the square crop|The photo fee is [260/290] euros for both views
+Entferne das Minzblatt aus dem Vorschaubild|Lass den Birnenstiel im quadratischen Ausschnitt|Das Honorar für beide Aufnahmen zusammen beträgt [260/290] Euro
+Retire la feuille de menthe de la vignette|Garde la queue de la poire dans le cadrage carré|Les deux photos coûtent ensemble [260/290] euros
+Togli la foglia di menta dalla miniatura|Mantieni il picciolo della pera nel taglio quadrato|Il compenso per le due foto è di [260/290] euro
+
+# binding
+Trace the river on a transparent overlay|Measure the fold with the guide open|The guide has [96/112] pages including the index
+Pause den Fluss auf Transparentpapier ab|Miss den Falz bei geöffnetem Buch|Der Naturführer hat mit Register [96/112] Seiten
+Décalque le tracé de la rivière|Mesure le pli avec le guide ouvert|Le guide compte [96/112] pages avec l'index
+Ricalca il fiume su carta trasparente|Misura la piega con la guida aperta|La guida ha [96/112] pagine compreso l'indice
+
+# ink
+Send the printer a dry swatch|Compare the blues under the café lights|The paper weighs [120/140] grams per square metre
+Schick der Druckerei ein trockenes Farbmuster|Vergleiche die Blautöne im Licht des Cafés|Das Papier wiegt [120/140] Gramm pro Quadratmeter
+Envoie un échantillon sec à l'imprimeur|Compare les bleus sous les lampes du café|Le papier pèse [120/140] grammes au mètre carré
+Manda un campione asciutto alla tipografia|Confronta i blu sotto le luci del bar|La carta pesa [120/140] grammi al metro quadro
+
+# type
+Align the arrival times with the fold|Check the weekday table before Thursday|The new timetable takes effect on [3 March/13 March]
+Richte die Ankunftszeiten am Falz aus|Prüfe die Werktagstabelle vor Donnerstag|Der neue Fahrplan gilt ab dem [3. März/13. März]
+Aligne les heures d'arrivée sur le pli|Vérifie le tableau de semaine avant jeudi|Le nouvel horaire entre en vigueur le [3 mars/13 mars]
+Allinea gli orari di arrivo alla piega|Controlla la tabella feriale prima di giovedì|Il nuovo orario entra in vigore il [3 marzo/13 marzo]
+
+# jackets
+Mark the spine centre on the proof|Check the flap against a fresh copy|The cover stock costs [32/37] euros per pack
+Markiere die Rückenmitte auf dem Abzug|Prüfe die Klappe an einem neuen Exemplar|Das Umschlagpapier kostet [32/37] Euro pro Packung
+Marque le milieu du dos sur l'épreuve|Vérifie le rabat sur un exemplaire neuf|Le papier de couverture coûte [32/37] euros le paquet
+Segna il centro del dorso sulla prova|Controlla il risvolto su una copia nuova|La carta per le copertine costa [32/37] euro a pacco
+
+# carton
+Try the sleeve with a half-empty box|Show the shop the narrow side first|The first shipment contains [240/420] boxes
+Teste die Banderole an einer halbleeren Schachtel|Zeig dem Laden zuerst die Schmalseite|Die erste Lieferung enthält [240/420] Schachteln
+Essaie le fourreau sur une boîte à moitié vide|Montre d'abord le petit côté à la boutique|La première livraison comprend [240/420] boîtes
+Prova la fascetta su una scatola mezza vuota|Mostra prima il lato stretto al negozio|La prima consegna comprende [240/420] scatole
+
+# plinth
+Move the paper figure closer to the tracks|Measure the gap below the station roof|The model is built at [1:76/1:87] scale
+Stell die Papierfigur näher an die Gleise|Miss den Abstand unter dem Bahnhofsdach|Das Modell hat den Maßstab [1:76/1:87]
+Rapproche le personnage en papier des rails|Mesure l'espace sous le toit de la gare|La maquette est à l'échelle [1:76/1:87]
+Sposta la figura di carta più vicino ai binari|Misura lo spazio sotto il tetto della stazione|Il plastico è in scala [1:76/1:87]
+
+# loom
+Weave one sample with the colours reversed|Photograph the fabric before it dries|The fabric costs [36/39] euros per metre
+Webe ein Muster mit vertauschten Farben|Fotografiere den Stoff vor dem Trocknen|Der Stoff kostet [36/39] Euro pro Meter
+Tisse un échantillon en inversant les couleurs|Photographie le tissu avant qu'il sèche|Le tissu coûte [36/39] euros le mètre
+Tessi un campione a colori invertiti|Fotografa il tessuto prima che si asciughi|Il tessuto costa [36/39] euro al metro
+
+# ceramics
+Label the samples by shelf|Pack the bowls separately if they go by post|The order covers [12/18] sets of bowls
+Beschrifte die Muster nach Ofenplatte|Verpacke die Schalen beim Postversand einzeln|Der Auftrag umfasst [12/18] Schalensets
+Étiquette les essais selon leur étage dans le four|Emballe les bols séparément en cas d'envoi postal|La commande porte sur [12/18] lots de bols
+Etichetta i campioni in base al ripiano|Imballa le ciotole separatamente se viaggiano per posta|L'ordine comprende [12/18] set di ciotole
+
+# wayfinding
+Draw the postcard shelf on the plan|Walk the route from the ticket desk before opening|The guided tour starts in the [courtyard/shop]
+Zeichne das Postkartenregal im Plan ein|Geh vor der Öffnung den Weg von der Kasse aus ab|Die Führung beginnt [im Hof/im Laden]
+Dessine le présentoir à cartes postales sur le plan|Teste le trajet depuis la billetterie avant l'ouverture|La visite guidée commence dans la [cour/boutique]
+Disegna lo scaffale delle cartoline sulla pianta|Prova il percorso dalla biglietteria prima dell'apertura|La visita guidata inizia [nel cortile/in negozio]
+
+# costume
+Test the velvet under warm light|Keep the original buttons on both sleeves|The dress rehearsal is on [Tuesday/Thursday] at 14:00
+Teste den Samt bei warmem Licht|Lass die ursprünglichen Knöpfe an beiden Ärmeln|Die Generalprobe ist am [Dienstag/Donnerstag] um 14 Uhr
+Teste le velours sous une lumière chaude|Garde les boutons d'origine sur les deux manches|La générale a lieu [mardi/jeudi] à 14 h
+Prova il velluto con una luce calda|Tieni i bottoni originali su entrambe le maniche|La prova generale è [martedì/giovedì] alle 14
+
+# weather
+Attach the chart for the last dry week|Check the camera clock after sunset|The garden gauge is [60/80] metres from the building
+Füge die Kurve der letzten trockenen Woche bei|Prüfe die Kamerauhr nach Sonnenuntergang|Der Regenmesser im Garten steht [60/80] Meter vom Gebäude entfernt
+Joins la courbe de la dernière semaine sèche|Vérifie l'horloge de la caméra après le coucher du soleil|Le pluviomètre du jardin se trouve à [60/80] mètres du bâtiment
+Allega il grafico dell'ultima settimana asciutta|Controlla l'orologio della telecamera dopo il tramonto|Il pluviometro in giardino dista [60/80] metri dall'edificio
+
+# counts
+Keep passengers out of the rider total|Compare the morning and evening counts separately|The market runs on [Wednesdays/Saturdays] until noon
+Zähle Mitfahrende nicht bei den Fahrenden mit|Vergleiche die Morgenwerte und die Abendwerte getrennt|Der Markt läuft [mittwochs/samstags] bis Mittag
+Exclus les passagers du total des cyclistes|Compare séparément les relevés du matin et du soir|Le marché se tient le [mercredi/samedi] jusqu'à midi
+Escludi i passeggeri dal totale dei ciclisti|Confronta separatamente i dati del mattino e della sera|Il mercato si tiene il [mercoledì/sabato] fino a mezzogiorno
+
+# scans
+Measure the spacing between the pinholes|Return the plans to the flat drawer by 17:00|The original sheet is [110/140] cm long
+Miss den Abstand zwischen den Einstichen|Leg die Pläne bis 17 Uhr zurück in die Planschublade|Der Originalbogen ist [110/140] cm lang
+Mesure l'écart entre les trous d'épingle|Remets les plans dans le tiroir à plat avant 17 h|La feuille originale mesure [110/140] cm de long
+Misura la distanza tra i fori|Rimetti i disegni nella cassettiera entro le 17|Il foglio originale è lungo [110/140] cm
+
+# freight
+Keep each pallet on a separate sheet|Check the driver's slips against the afternoon log|Collection starts at [06:30/08:30] on Monday
+Verwende für jede Palette ein eigenes Blatt|Vergleiche die Wiegezettel mit dem Nachmittagsprotokoll|Die Abholung beginnt am Montag um [06:30/08:30] Uhr
+Utilise une feuille par palette|Compare les tickets du chauffeur au registre de l'après-midi|L'enlèvement commence lundi à [6 h 30/8 h 30]
+Usa un foglio per ogni pallet|Confronta i tagliandi dell'autista con il registro del pomeriggio|Il ritiro inizia lunedì alle [6:30/8:30]
+
+# clock
+Note the wind in the field log|Compare the last train with the midday recording|The gap at the last whistle is [70/90] milliseconds
+Trag den Wind ins Feldbuch ein|Vergleiche den letzten Zug mit der Mittagsaufnahme|Beim letzten Pfiff beträgt der Abstand [70/90] Millisekunden
+Note le vent dans le carnet de terrain|Compare le dernier train à la prise de midi|L'écart au dernier coup de sifflet est de [70/90] millisecondes
+Annota il vento sul quaderno di campo|Confronta l'ultimo treno con la registrazione di mezzogiorno|Lo scarto all'ultimo fischio è di [70/90] millisecondi

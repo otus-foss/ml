@@ -1,0 +1,212 @@
+# board a:active b:completed
+{p} / I copied the two items from the board while everyone was still in the room. / {a} / {b} / {q} / I’ve since heard back from the person who kept the minutes. The [second|first] item is already done. The [first|second] one is still yours, as we agreed at the table.
+{p} / Ich habe die beiden Punkte von der Tafel abgeschrieben, als noch alle im Raum waren. / {a} / {b} / {q} / Inzwischen habe ich eine Rückmeldung aus dem Protokollteam. Den [zweiten|ersten] Punkt können wir als erledigt abhaken. Der [erste|zweite] bleibt wie am Tisch vereinbart bei dir.
+{p} / J’ai recopié les deux points du tableau pendant que tout le monde était encore là. / {a} / {b} / {q} / La personne qui a pris les notes vient de me répondre. On peut cocher le [deuxième|premier] point, c’est fait. Le [premier|deuxième] reste pour toi comme convenu en réunion.
+{p} / Ho copiato i due punti dalla lavagna quando eravamo ancora tutti in sala. / {a} / {b} / {q} / Mi ha appena risposto chi ha scritto il verbale. Possiamo spuntare il [secondo|primo] punto, è già fatto. Il [primo|secondo] resta a te come concordato al tavolo.
+
+# margin a:withdrawn b:active
+I found the page you were asking about. The line through the [first|second] point means we dropped it, and the circle around the [second|first] means we still need you to take care of it. / 1. {a} + 2. {b} / {p} / {q}
+Ich habe die Seite gefunden, nach der du gefragt hast. Den [ersten|zweiten] Punkt haben wir gestrichen, deshalb der Strich quer durch die Zeile. Der Kreis um den [zweiten|ersten] heisst, dass du dich noch darum kümmern sollst. / 1. {a} + 2. {b} / {p} / {q}
+J’ai retrouvé la page que tu cherchais. Le trait sur le [premier|deuxième] point veut dire qu’on l’a abandonné. Le cercle autour du [deuxième|premier] indique qu’on compte toujours sur toi pour t’en occuper. / 1. {a} + 2. {b} / {p} / {q}
+Ho trovato la pagina che cercavi. La riga sul [primo|secondo] punto significa che l’abbiamo tolto. Il cerchio intorno al [secondo|primo] indica che aspettiamo ancora che te ne occupi tu. / 1. {a} + 2. {b} / {p} / {q}
+
+# handover a:completed b:active
+{p} / I wrote two things down for you during the discussion. / {a} + {b} / {q} / Just caught up with the others on my way out. Someone on the team already took care of the [first|second] one this morning. That leaves you with the [second|first] one.
+{p} / Während der Besprechung habe ich zwei Dinge für dich aufgeschrieben. / {a} + {b} / {q} / Auf dem Weg nach draussen habe ich die anderen noch getroffen. Um den [ersten|zweiten] Punkt hat sich heute früh schon jemand aus dem Team gekümmert. Für dich bleibt also der [zweite|erste].
+{p} / Pendant la discussion j’ai noté deux choses pour toi. / {a} + {b} / {q} / Je viens de croiser les autres en sortant. Quelqu’un de l’équipe s’est déjà occupé du [premier|deuxième] point ce matin. Il te reste donc le [deuxième|premier].
+{p} / Durante la discussione ho segnato due cose per te. / {a} + {b} / {q} / Ho appena incontrato gli altri uscendo. Una persona della squadra ha già sistemato il [primo|secondo] punto stamattina. A te rimane quindi il [secondo|primo].
+
+# choice a:active b:ambiguous
+{p} / We ran out of time just as we got to the part about who would do what. My notes have two entries under your name. / A. {a} / B. {b} / The person who chaired the meeting confirmed [A|B] for you. We’re still trying to work out whether [B|A] was a suggestion or a decision. / {q}
+{p} / Als es um die Verteilung der Aufgaben ging, war die Zeit schon um. In meinen Notizen stehen zwei Einträge unter deinem Namen. / A. {a} / B. {b} / Die Sitzungsleitung hat dir [A|B] fest zugeteilt. Bei [B|A] versuchen wir noch zu klären, ob das ein Vorschlag oder ein Beschluss war. / {q}
+{p} / On a manqué de temps au moment de répartir le travail. Dans mes notes il y a deux lignes sous ton nom. / A. {a} / B. {b} / La personne qui présidait la séance a confirmé que le point [A|B] te revient. Pour [B|A] on essaie encore de savoir si c’était une idée ou une décision. / {q}
+{p} / Proprio quando siamo arrivati alla divisione del lavoro è finito il tempo. Nei miei appunti ci sono due voci sotto il tuo nome. / A. {a} / B. {b} / Chi presiedeva la riunione ha confermato che il punto [A|B] spetta a te. Per [B|A] stiamo ancora cercando di capire se fosse una proposta o una decisione. / {q}
+
+# revision a:active b:withdrawn
+{p} / You asked which version of the list we settled on after the break. These are the two points that were on it when you left. / • {a} + • {b} / We went back over both with the whole group. The [first|second] one stands. We decided against the [second|first] one after hearing the reasons on both sides. / {q}
+{p} / Du wolltest wissen, auf welche Fassung der Liste wir uns nach der Pause geeinigt haben. Als du gegangen bist, standen diese beiden Punkte darauf. / • {a} + • {b} / Wir sind beide noch einmal mit der ganzen Runde durchgegangen. Der [erste|zweite] gilt weiterhin. Gegen den [zweiten|ersten] haben wir uns nach der Aussprache entschieden. / {q}
+{p} / Tu voulais savoir quelle version de la liste on avait retenue après la pause. À ton départ elle contenait ces deux points. / • {a} + • {b} / On les a repris tous les deux avec le groupe au complet. Le [premier|deuxième] tient toujours. On a renoncé au [deuxième|premier] après avoir entendu les arguments des deux côtés. / {q}
+{p} / Mi chiedevi su quale versione della lista ci fossimo messi d’accordo dopo la pausa. Quando sei andato via c’erano questi due punti. / • {a} + • {b} / Li abbiamo ripresi entrambi con il gruppo al completo. Il [primo|secondo] resta valido. Al [secondo|primo] abbiamo rinunciato dopo aver sentito le ragioni di tutti. / {q}
+
+# duplicate a:completed b:active
+Only the [lower|upper] half of the page still needs your attention. The [upper|lower] half covers something we confirmed was already done when we went through the list. I kept both halves together so the note in the middle would make sense. / {a} / {p} / {b} / {q}
+Nur der [untere|obere] Teil der Seite ist für dich noch offen. Im [oberen|unteren] Teil geht es um etwas, das laut Rückmeldung in der Sitzung schon erledigt ist. Ich habe beides zusammen gelassen, damit die Notiz dazwischen verständlich ist. / {a} / {p} / {b} / {q}
+Il ne te reste que la partie [du bas|du haut] de la page. La partie [du haut|du bas] concerne un point déjà réglé selon les retours en réunion. J’ai gardé les deux ensemble pour que la note du milieu reste compréhensible. / {a} / {p} / {b} / {q}
+Per te rimane aperta solo la parte [in basso|in alto] della pagina. La parte [in alto|in basso] riguarda una cosa che in riunione ci hanno confermato di aver già fatto. Ho tenuto insieme le due parti perché si capisse la nota in mezzo. / {a} / {p} / {b} / {q}
+# colour a:active b:withdrawn
+{p} / We used different pens to keep track of the changes. You probably won’t see the colours on the copy you got through the office, so I’ve put them back in here. / Blue. {a} / Green. {b} / {q} / In the end we kept the item in [blue|green] for you and took the one in [green|blue] off the list.
+{p} / Wir haben die Änderungen mit verschiedenen Stiften festgehalten. Auf der Kopie aus dem Büro sind die Farben wahrscheinlich nicht mehr zu erkennen, deshalb habe ich sie hier dazugeschrieben. / Blau. {a} / Grün. {b} / {q} / Zum Schluss haben wir den Punkt in [Blau|Grün] für dich beibehalten und den in [Grün|Blau] gestrichen.
+{p} / On a utilisé des stylos de couleur pour suivre les changements. Sur la copie qui est passée par le bureau tu ne verras sans doute plus les couleurs, alors je les ai remises ici. / Bleu. {a} / Vert. {b} / {q} / Au final on t’a laissé le point en [bleu|vert] et on a retiré celui en [vert|bleu].
+{p} / Abbiamo usato penne diverse per tenere traccia delle modifiche. Sulla copia che ti è arrivata dall’ufficio i colori probabilmente non si distinguono più, quindi li ho indicati qui. / Blu. {a} / Verde. {b} / {q} / Alla fine abbiamo tenuto per te il punto in [blu|verde] e tolto quello in [verde|blu].
+
+# sections a:completed b:active
+{p} / [What we got done|What’s left for you] / {a} / {q} / [What’s left for you|What we got done] / {b}
+{p} / [Was wir erledigt haben|Was für dich offen ist] / {a} / {q} / [Was für dich offen ist|Was wir erledigt haben] / {b}
+{p} / [Ce qu’on a réglé|Ce qu’il te reste à faire] / {a} / {q} / [Ce qu’il te reste à faire|Ce qu’on a réglé] / {b}
+{p} / [Quello che abbiamo già fatto|Quello che resta a te] / {a} / {q} / [Quello che resta a te|Quello che abbiamo già fatto] / {b}
+
+# record a:active b:irrelevant
+I put the example back next to the actual request because we spent so much time trying to remember how the mix-up happened. The [second|first] line was just an example for the person learning to take minutes. The [first|second] is the request for you. / {a} + {b} / {p} / {q}
+Ich habe den Übungseintrag wieder neben den echten gesetzt. Wir haben ja lange überlegt, wie es zu der Verwechslung kam. Die [zweite|erste] Zeile war nur ein Beispiel für die Einarbeitung in die Protokollführung. Die [erste|zweite] ist der Auftrag an dich. / {a} + {b} / {p} / {q}
+J’ai remis la ligne d’exercice à côté de la vraie. On a passé tellement de temps à chercher comment la confusion avait pu se produire. La [deuxième|première] ligne était un exemple pour la personne qui apprend à rédiger les comptes rendus. La [première|deuxième] est la demande qui t’est adressée. / {a} + {b} / {p} / {q}
+Ho rimesso la riga di prova vicino a quella vera. Abbiamo passato un bel po’ di tempo a ricostruire come fosse nato l’equivoco. La [seconda|prima] riga era solo un esempio per chi sta imparando a scrivere i verbali. La [prima|seconda] è la richiesta per te. / {a} + {b} / {p} / {q}
+
+# short a:withdrawn b:active
+{a} + {b} / Sorry, scratch the [first|second] one. Just the [second|first], please.
+{a} + {b} / Sorry, den [ersten|zweiten] Punkt streichen wir. Bitte nur den [zweiten|ersten].
+{a} + {b} / Pardon, on oublie le [premier|deuxième] point. Juste le [deuxième|premier], merci.
+{a} + {b} / Scusa, cancella il [primo|secondo] punto. Solo il [secondo|primo], grazie.
+
+# annotation a:active b:completed
+Two things from our call. / {a} ([Still open|Done this morning]) + {b} ([Done this morning|Still open])
+Zwei Punkte aus dem Telefonat. / {a} ([Noch offen|Heute früh erledigt]) + {b} ([Heute früh erledigt|Noch offen])
+Deux points de notre appel. / {a} ([En attente|Fait ce matin]) + {b} ([Fait ce matin|En attente])
+Due punti della telefonata. / {a} ([Da fare|Fatto stamattina]) + {b} ([Fatto stamattina|Da fare])
+
+# reply a:ambiguous b:active
+I can confirm the [second|first] request. I still have two different accounts of what we agreed on the [first|second]. / {a} / {b} / {p}
+Die [zweite|erste] Bitte kann ich bestätigen. Zur [ersten|zweiten] habe ich noch zwei unterschiedliche Aussagen darüber, was wir vereinbart haben. / {a} / {b} / {p}
+Je te confirme la [deuxième|première] demande. Pour la [première|deuxième] j’ai encore deux versions de ce qu’on avait décidé. / {a} / {b} / {p}
+Ti confermo la [seconda|prima] richiesta. Per la [prima|seconda] ho ancora due versioni diverse di quello che avevamo deciso. / {a} / {b} / {p}
+
+# diary f:withdrawn g:active
+{p} / I checked the calendar against the copy we printed for the meeting. We changed the entry while the printer was running and I couldn’t remember which one you picked up. / On paper + {f} / In the calendar + {g} / {q} / I’ve heard back now. The [calendar|paper copy] is right. The [paper copy|calendar] is out of date.
+{p} / Ich habe den Kalender mit dem Ausdruck für die Sitzung verglichen. Wir haben den Eintrag geändert, während der Drucker lief, und ich wusste nicht mehr, welche Fassung du mitgenommen hattest. / Auf Papier + {f} / Im Kalender + {g} / {q} / Jetzt habe ich die Bestätigung. Es gilt [der Kalender|der Ausdruck]. [Der Ausdruck|Der Kalender] ist überholt.
+{p} / J’ai comparé l’agenda avec la feuille imprimée pour la séance. On a modifié la ligne pendant l’impression et je ne savais plus quelle version tu avais emportée. / Sur papier + {f} / Dans l’agenda + {g} / {q} / Je viens d’avoir la confirmation. [L’agenda|La feuille] fait foi. [La feuille est périmée|L’agenda est périmé].
+{p} / Ho confrontato l’agenda con la copia stampata per la riunione. Abbiamo modificato la voce mentre la stampante era in funzione e non ricordavo quale versione avessi preso. / Su carta + {f} / In agenda + {g} / {q} / Ora ho avuto conferma. Vale [l’agenda|il foglio]. [Il foglio è superato|L’agenda è superata].
+
+# brief f:active g:withdrawn
+[Confirmed|Superseded] + {f} / [Superseded|Confirmed] + {g}
+[Bestätigt|Überholt] + {f} / [Überholt|Bestätigt] + {g}
+[Confirmé|Annulé] + {f} / [Annulé|Confirmé] + {g}
+[Confermato|Superato] + {f} / [Superato|Confermato] + {g}
+# notice f:active
+{f} / {p}
+{f} / {p}
+{f} / {p}
+{f} / {p}
+
+# confirmation f:active
+Just got confirmation in writing. {f}
+Jetzt habe ich es schriftlich. {f}
+Je viens de recevoir la confirmation écrite. {f}
+È appena arrivata la conferma scritta. {f}
+
+# missing f:active
+{p} / {q} / You mentioned that part of the message was missing on your phone. I had the same problem when I opened it after the meeting. The last line had ended up underneath a picture of the board and I only saw it when I turned the screen sideways. / {f}
+{p} / {q} / Du hast gesagt, dass auf deinem Handy ein Teil der Nachricht fehlt. Mir ging es nach der Sitzung beim Öffnen genauso. Die letzte Zeile war unter ein Foto der Tafel gerutscht. Ich habe sie erst gesehen, als ich das Handy quer gehalten habe. / {f}
+{p} / {q} / Tu disais qu’il manquait une partie du message sur ton téléphone. J’ai eu le même problème en l’ouvrant après la réunion. La dernière ligne avait glissé sous une photo du tableau et je ne l’ai vue qu’en tournant mon téléphone. / {f}
+{p} / {q} / Dicevi che sul telefono ti mancava un pezzo del messaggio. È successo anche a me quando l’ho aperto dopo la riunione. L’ultima riga era finita sotto una foto della lavagna e l’ho vista solo girando il telefono in orizzontale. / {f}
+
+# two a:active b:active
+I’ve split my notes into two parts because we talked about each of these at a different point in the meeting. You had asked me to send both requests together so you could plan the work around the rest of your week. / {p} / {a} / {q} / {b}
+Ich habe meine Notizen aufgeteilt, weil wir die beiden Dinge an verschiedenen Stellen der Sitzung besprochen haben. Du hattest mich gebeten, dir beide Aufträge zusammen zu schicken, damit du die Arbeit für den Rest der Woche einteilen kannst. / {p} / {a} / {q} / {b}
+J’ai séparé mes notes en deux car on a abordé ces sujets à des moments différents de la réunion. Tu m’avais demandé de t’envoyer les deux demandes ensemble pour pouvoir organiser ton travail sur le reste de la semaine. / {p} / {a} / {q} / {b}
+Ho diviso gli appunti in due parti perché abbiamo affrontato questi temi in momenti diversi della riunione. Mi avevi chiesto di mandarti insieme le due richieste per poter organizzare il lavoro del resto della settimana. / {p} / {a} / {q} / {b}
+
+# both a:active b:active
+Both points are still with you. / 1. {a} + 2. {b}
+Beide Punkte liegen weiterhin bei dir. / 1. {a} + 2. {b}
+Les deux points restent de ton ressort. / 1. {a} + 2. {b}
+Restano a te entrambi i punti. / 1. {a} + 2. {b}
+
+# agenda f:active a:active
+{f} / The last part of our discussion didn’t make it into the short version of the minutes. I was sitting next to the person taking notes and we both thought someone else was writing up the part after the break. Here’s what I remember. / {p} / {q} / One thing for you before we meet again. {a}
+{f} / In der Kurzfassung des Protokolls fehlt der Schluss unserer Diskussion. Ich sass neben der Person, die mitgeschrieben hat, und wir dachten beide, jemand anders würde den Teil nach der Pause festhalten. So ist es mir in Erinnerung geblieben. / {p} / {q} / Eine Bitte an dich vor dem nächsten Treffen. {a}
+{f} / La fin de notre discussion manque dans la version courte du compte rendu. J’étais à côté de la personne qui prenait les notes et on pensait tous les deux que quelqu’un d’autre s’occupait de la partie après la pause. Voilà ce dont je me souviens. / {p} / {q} / Une demande pour toi avant de se revoir. {a}
+{f} / Nella versione breve del verbale manca la fine della discussione. Ero accanto a chi prendeva appunti e pensavamo entrambi che ci fosse qualcun altro a scrivere la parte dopo la pausa. Ecco quello che ricordo. / {p} / {q} / Una cosa per te prima di rivederci. {a}
+
+# decision a:active f:active
+{p} / {a} / {q} / We were about to leave when the person who runs the meetings came back with an answer to the question you’d asked earlier. I wrote it straight into my notebook this time, so you have the exact wording. / {f}
+{p} / {a} / {q} / Wir wollten gerade gehen, als die Sitzungsleitung mit einer Antwort auf deine Frage von vorhin zurückkam. Diesmal habe ich die Antwort gleich in mein Heft geschrieben, damit du den genauen Wortlaut hast. / {f}
+{p} / {a} / {q} / On allait partir quand la personne qui dirige les réunions est revenue avec la réponse à ta question de tout à l’heure. Cette fois je l’ai notée tout de suite dans mon carnet pour te donner les termes exacts. / {f}
+{p} / {a} / {q} / Stavamo per andare via quando chi dirige le riunioni è tornato con la risposta alla tua domanda di prima. Questa volta l’ho scritta subito sul quaderno per riportarti le parole esatte. / {f}
+
+# correction g:withdrawn a:active f:active
+The reminder still has the old information. {g} / {p} / One request for you. {a} / {q} / I spoke to the organiser after we went our separate ways. The change we discussed has gone through even though the reminder went out before anyone could update it. / {f}
+In der Erinnerung steht noch die alte Angabe. {g} / {p} / Eine Bitte an dich. {a} / {q} / Nach unserem Abschied habe ich noch mit der Organisatorin gesprochen. Die besprochene Änderung ist durch, auch wenn die Erinnerung schon rausging, bevor jemand sie anpassen konnte. / {f}
+Le rappel contient encore l’ancienne information. {g} / {p} / Une chose pour toi. {a} / {q} / Après notre départ j’ai parlé à l’organisatrice. Le changement dont on a discuté est bien passé même si le rappel est parti avant que quelqu’un ait pu le corriger. / {f}
+Nel promemoria c’è ancora la vecchia indicazione. {g} / {p} / Una richiesta per te. {a} / {q} / Dopo che ci siamo salutati ho parlato con l’organizzatrice. La modifica di cui abbiamo discusso è passata anche se il promemoria è partito prima che qualcuno potesse aggiornarlo. / {f}
+
+# ping a:active f:active
+{a} / And I just heard back. {f}
+{a} / Gerade kam die Antwort. {f}
+{a} / Et je viens d’avoir la réponse. {f}
+{a} / Intanto è arrivata la risposta. {f}
+
+# simple a:active
+{a}
+{a}
+{a}
+{a}
+
+# context a:active
+{p} / {a}
+{p} / {a}
+{p} / {a}
+{p} / {a}
+
+# before a:active
+{a} / I know you had to leave before the end. I managed to find a seat closer to the front after the break and could finally hear what the people around the table were saying. This is the bit of the discussion that led to my request. / {p} / {q}
+{a} / Du musstest ja vor dem Ende weg. Nach der Pause habe ich weiter vorne einen Platz gefunden und konnte endlich hören, was die Leute am Tisch gesagt haben. Aus diesem Teil der Diskussion ist meine Bitte entstanden. / {p} / {q}
+{a} / Je sais que tu as dû partir avant la fin. Après la pause j’ai trouvé une place plus près du premier rang et j’entendais enfin ce que disaient les gens autour de la table. Voici la partie de la discussion qui explique ma demande. / {p} / {q}
+{a} / So che sei dovuto andare via prima della fine. Dopo la pausa ho trovato posto più avanti e finalmente sentivo cosa dicevano le persone intorno al tavolo. Questa è la parte della discussione da cui nasce la mia richiesta. / {p} / {q}
+
+# middle a:active
+You were right about how little of our conversation ended up in the minutes. I went back to the notes I made on the train home and found a whole page on the question that took up most of the meeting. / {p} / Here’s where I could use your help. {a} / {q}
+Du hattest recht, von unserem Gespräch ist wenig im Protokoll gelandet. Ich habe noch einmal in den Notizen von der Heimfahrt im Zug nachgesehen. Zu der Frage, die uns fast die ganze Sitzung beschäftigt hat, habe ich dort eine ganze Seite gefunden. / {p} / Hier könnte ich deine Hilfe brauchen. {a} / {q}
+Tu avais raison, il reste peu de notre conversation dans le compte rendu. J’ai repris les notes que j’avais faites dans le train au retour. J’ai retrouvé une page entière sur la question qui nous a occupés pendant presque toute la séance. / {p} / Là j’aurais besoin de ton aide. {a} / {q}
+Avevi ragione, nel verbale è finito ben poco della nostra conversazione. Ho riletto gli appunti presi in treno al ritorno e ho trovato una pagina intera sulla questione che ci ha occupati per quasi tutta la riunione. / {p} / Qui mi servirebbe il tuo aiuto. {a} / {q}
+
+# postscript a:active
+{p} / {q} / That’s as far as we got in the room. I missed the conversation on the way back to the office because I went to return the key. Someone has just filled me in on the part that concerns you. / {a}
+{p} / {q} / So weit sind wir im Sitzungszimmer gekommen. Das Gespräch auf dem Rückweg ins Büro habe ich verpasst, weil ich noch den Schlüssel zurückgebracht habe. Eben hat mir jemand erzählt, worum es in dem Teil ging, der dich betrifft. / {a}
+{p} / {q} / On en était là en quittant la salle. J’ai raté la discussion sur le chemin du bureau parce que je suis allé rendre la clé. On vient de me raconter la partie qui te concerne. / {a}
+{p} / {q} / A questo punto siamo usciti dalla sala. Ho perso la conversazione sulla via del ritorno in ufficio perché sono andato a restituire la chiave. Mi hanno appena raccontato la parte che ti riguarda. / {a}
+
+# mixed a:completed b:withdrawn c:active
+{p} / Two lines from the first draft have changed. / {a} The team marked this as done when we compared notes. / {b} We dropped that after the vote. / {q} / The final copy has just one item next to your name. {c}
+{p} / Zwei Zeilen aus dem Entwurf haben sich geändert. / {a} Beim Abgleich hat das Team diesen Punkt als erledigt abgehakt. / {b} Das haben wir nach der Abstimmung gestrichen. / {q} / In der Endfassung steht nur ein Punkt neben deinem Namen. {c}
+{p} / Deux lignes de la première version ont changé. / {a} L’équipe a coché ce point comme terminé en reprenant les notes. / {b} On a abandonné ce point après le vote. / {q} / Dans la version finale il n’y a qu’un point à côté de ton nom. {c}
+{p} / Sono cambiate due righe della prima versione. / {a} Quando abbiamo confrontato gli appunti la squadra ha segnato questo punto come fatto. / {b} A questo abbiamo rinunciato dopo il voto. / {q} / Nella copia definitiva c’è un solo punto accanto al tuo nome. {c}
+# resolved a:completed b:completed
+{p} / These were the last two lines without a tick when we left the room. / {a} + {b} / {q} / I checked with everyone who stayed behind. They compared their copies and confirmed both jobs had already been done. There’s nothing left for you to do.
+{p} / Als wir aus dem Raum gingen, fehlte nur bei diesen beiden Zeilen noch das Häkchen. / {a} + {b} / {q} / Ich habe bei den Leuten nachgefragt, die noch geblieben sind. Sie haben ihre Listen verglichen und bestätigt, dass beides schon erledigt ist. Für dich bleibt nichts mehr offen.
+{p} / En sortant de la salle il nous restait ces deux lignes sans coche. / {a} + {b} / {q} / J’ai fait le tour des personnes restées sur place. Elles ont comparé leurs listes et confirmé que les deux points étaient déjà réglés. Il ne te reste rien à faire.
+{p} / Quando siamo usciti dalla sala mancava la spunta solo a queste due righe. / {a} + {b} / {q} / Ho sentito chi è rimasto. Hanno confrontato le loro liste e confermato che entrambe le cose erano già state fatte. Per te non resta niente da fare.
+
+# struck a:withdrawn b:withdrawn
+{a} / {b} / Update after the call. We’ve taken both off the list. Sorry for the extra email.
+{a} / {b} / Nachtrag nach dem Telefonat. Wir haben beides gestrichen. Sorry für die zusätzliche Mail.
+{a} / {b} / Du nouveau après l’appel. On a retiré les deux de la liste. Désolé pour le message en plus.
+{a} / {b} / Aggiornamento dopo la chiamata. Abbiamo tolto entrambi i punti dalla lista. Scusa per la mail in più.
+
+# unclear a:ambiguous
+{p} / I found this on a slip of paper inside my notebook. / {a} / There’s no name or date on it and I can’t tell whether we actually agreed to it or just talked about it.
+{p} / In meinem Heft lag ein Zettel mit dieser Notiz. / {a} / Es steht weder ein Name noch ein Datum darauf. Ich weiss nicht mehr, ob wir das wirklich vereinbart oder nur darüber gesprochen haben.
+{p} / J’ai retrouvé un bout de papier dans mon carnet avec cette note. / {a} / Il n’y a ni nom ni date et je ne sais plus si on s’était mis d’accord ou si on en avait juste parlé.
+{p} / Ho trovato un foglietto dentro il quaderno con questo appunto. / {a} / Non c’è né un nome né una data e non riesco a capire se l’avevamo concordato o se ne avevamo solo parlato.
+
+# exercise a:irrelevant f:irrelevant
+{p} / When we tried the new minutes form, I made up a request and a calendar entry just to see how much would fit on a printed page. / {a} / {f} / Both lines are examples. Neither came out of the meeting. / {q}
+{p} / Beim Test der neuen Protokollvorlage habe ich eine Bitte und einen Kalendereintrag erfunden. Ich wollte sehen, wie viel Text auf eine gedruckte Seite passt. / {a} / {f} / Beides sind Beispiele. Keiner der Einträge stammt aus der Sitzung. / {q}
+{p} / Pour essayer le nouveau modèle de compte rendu j’ai inventé une demande et une entrée d’agenda. Je voulais voir combien de texte tenait sur une page imprimée. / {a} / {f} / Ces deux lignes sont des exemples. Aucune ne vient de la réunion. / {q}
+{p} / Per provare il nuovo modello di verbale ho inventato una richiesta e una voce di calendario. Volevo vedere quanto testo entrava in una pagina stampata. / {a} / {f} / Sono due esempi. Nessuno dei due viene dalla riunione. / {q}
+
+# recap
+{p} / {q}
+{p} / {q}
+{p} / {q}
+{p} / {q}
+
+# closed a:withdrawn b:completed
+I promised to send you the details once I’d compared the notes with the list we drew up before the meeting. There was a bit of confusion over the two items under your name because the marks next to them looked so similar. / {p} / {a} This is the one we cancelled. / {q} / {b} This is the one we finished.
+Ich wollte dir noch die Einzelheiten schicken, sobald ich die Notizen mit der Liste von vor der Sitzung verglichen hatte. Bei den beiden Punkten unter deinem Namen gab es ein Missverständnis, weil die Zeichen daneben fast gleich aussahen. / {p} / {a} Diesen Punkt haben wir gestrichen. / {q} / {b} Diesen haben wir erledigt.
+Je devais t’envoyer le détail après avoir comparé les notes à la liste préparée avant la séance. Il y a eu un malentendu sur les deux points sous ton nom parce que les signes dans la marge se ressemblaient beaucoup. / {p} / {a} C’est le point qu’on a annulé. / {q} / {b} Celui-là est fait.
+Ti avevo promesso i dettagli dopo aver confrontato gli appunti con la lista preparata prima della riunione. C’è stato un equivoco sui due punti sotto il tuo nome perché i segni a margine si somigliavano molto. / {p} / {a} Questo è il punto che abbiamo annullato. / {q} / {b} Questo invece è fatto.
+
+# conflict f:ambiguous g:ambiguous
+My calendar says one thing and the note from the organiser says another. / {f} / {g} / Neither has a revision date. I don’t yet know which version is right.
+In meinem Kalender steht etwas anderes als in der Notiz der Organisatorin. / {f} / {g} / Bei beiden fehlt das Änderungsdatum. Ich weiss noch nicht, welche Fassung stimmt.
+Mon agenda et la note de l’organisatrice ne disent pas la même chose. / {f} / {g} / Aucune date de modification n’apparaît. Je ne sais pas encore quelle version est la bonne.
+La mia agenda e la nota dell’organizzatrice dicono due cose diverse. / {f} / {g} / Manca la data di modifica su entrambe. Non so ancora quale versione sia giusta.

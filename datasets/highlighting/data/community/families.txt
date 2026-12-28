@@ -1,0 +1,55 @@
+# list
+I had two things written down for your family after our last conversation.
+Nach unserem letzten Gespräch hatte ich für Ihre Familie zwei Dinge notiert.
+Après notre dernière conversation j'avais noté deux choses pour votre famille.
+Dopo l'ultima conversazione avevo segnato due cose per la vostra famiglia.
+# list2
+Here are the requests we sent home with the children in the last folder.
+Diese beiden Bitten haben wir den Kindern in der letzten Mappe mitgegeben.
+Voici les deux demandes que nous avons glissées dans la dernière pochette des enfants.
+Ecco le due richieste che abbiamo inserito nell'ultima cartellina dei bambini.
+# initial
+That's what has changed since I sent the note home. Here are both requests again for reference.
+Das hat sich seit meinem Elternbrief geändert. Hier noch einmal beide ursprünglichen Bitten zum Nachlesen.
+Voilà ce qui a changé depuis le mot aux familles. Je rappelle ici les deux demandes d'origine.
+Questa è la novità rispetto al messaggio alle famiglie. Riporto per comodità entrambe le richieste iniziali.
+# one
+This was on the first note we sent home.
+Das stand auf dem ersten Zettel, den wir mitgegeben haben.
+Voici ce qui figurait sur le premier mot aux familles.
+Questo era sul primo avviso alle famiglie.
+# open2
+The other request still applies to your family.
+Die andere Bitte gilt für Ihre Familie weiterhin.
+L'autre demande concerne toujours votre famille.
+L'altra richiesta vale ancora per la vostra famiglia.
+# both
+We still need your help with two things for the class.
+Bei zwei Dingen brauchen wir noch Ihre Hilfe für die Klasse.
+Pour la classe nous avons encore besoin de votre aide sur deux points.
+Per la classe abbiamo ancora bisogno del vostro aiuto per due cose.
+# both2
+These two items from our conversation are still on the list for your family.
+Diese beiden Punkte aus unserem Gespräch stehen für Ihre Familie noch auf der Liste.
+Ces deux points de notre conversation restent sur la liste de votre famille.
+Questi due punti della nostra conversazione restano in lista per la vostra famiglia.
+# ambiguous
+Two items are pencilled in beside your child's name but I can't tell if they actually apply to your family.
+Neben dem Namen Ihres Kindes stehen zwei Punkte mit Bleistift. Ich weiss nicht, ob sie für Ihre Familie gelten.
+Deux points figurent au crayon à côté du nom de votre enfant mais je ne sais pas si votre famille est concernée.
+Accanto al nome di vostro figlio ci sono due voci a matita ma non so se riguardino la vostra famiglia.
+# ambiguous2
+On one list these are for your class and on the other they're for the class next door.
+Auf einer Liste steht das bei Ihrer Klasse und auf der anderen bei der Nachbarklasse.
+Sur une liste ces deux points concernent votre classe et sur l'autre celle d'à côté.
+Su un elenco queste due cose riguardano la vostra classe e sull'altro la classe accanto.
+# other
+For comparison, here's the note from the school in the next village to its families.
+Zum Vergleich hier die Mitteilung der Schule im Nachbarort an die Familien.
+Voici pour comparaison le mot que l'école du village voisin a envoyé aux familles.
+Per confronto ecco il messaggio che la scuola del paese vicino ha inviato alle famiglie.
+# other2
+These are samples the children used when we practised writing a note to families in class.
+Das sind die Beispiele aus der Stunde, in der die Kinder geübt haben, einen Elternbrief zu schreiben.
+Voici les exemples utilisés en classe pour apprendre à rédiger un mot aux familles.
+Questi sono gli esempi usati in classe per imparare a scrivere un avviso alle famiglie.

@@ -1,0 +1,10 @@
+/transformer/base/
+/transformer/tokenizer.model
+/training/assets/
+/training/run*/
+/training/tmp/
+/training/*.json
+/contextual/cache/
+/contextual/run/
+/contextual/tmp/
+/contextual/*.json

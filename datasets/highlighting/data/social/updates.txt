@@ -1,0 +1,159 @@
+first
+I had two things down for you.|The first one still stands. Forget the second.|The second one still stands. Forget the first.
+Für dich hatte ich zwei Sachen auf dem Zettel.|Das Erste gilt noch. Vergiss das Zweite.|Das Zweite gilt noch. Vergiss das Erste.
+J'avais noté deux choses pour toi.|La première tient toujours. Oublie la deuxième.|La deuxième tient toujours. Oublie la première.
+Avevo segnato due cose per te.|La prima vale ancora. Lascia perdere la seconda.|La seconda vale ancora. Lascia perdere la prima.
+
+cross
+Here's what we put on the fridge after we spoke.|I crossed out the bottom line this morning. I still need your help with the one above it.|I crossed out the top line this morning. I still need your help with the one below it.
+Das hatten wir nach unserem Gespräch an den Kühlschrank gehängt.|Die untere Zeile hab ich heute Morgen gestrichen. Bei der darüber brauch ich noch deine Hilfe.|Die obere Zeile hab ich heute Morgen gestrichen. Bei der darunter brauch ich noch deine Hilfe.
+Voilà ce qu'on avait mis sur le frigo après notre discussion.|J'ai barré la ligne du bas ce matin. J'ai encore besoin de toi pour celle du haut.|J'ai barré la ligne du haut ce matin. J'ai encore besoin de toi pour celle du bas.
+Ecco cosa avevamo attaccato al frigo dopo averne parlato.|Stamattina ho cancellato la riga sotto. Per quella sopra ho ancora bisogno di te.|Stamattina ho cancellato la riga sopra. Per quella sotto ho ancora bisogno di te.
+
+maybe
+I made a note of both ideas while we were talking.|Only the first is definite. We're still debating whether to ask you about the second.|Only the second is definite. We're still debating whether to ask you about the first.
+Ich hab mir beim Telefonieren beide Ideen notiert.|Fest steht nur die erste. Bei der zweiten überlegen wir noch, ob wir dich überhaupt fragen.|Fest steht nur die zweite. Bei der ersten überlegen wir noch, ob wir dich überhaupt fragen.
+J'ai noté les deux idées pendant qu'on parlait.|Seule la première est confirmée. Pour la deuxième on se demande encore si on va te solliciter.|Seule la deuxième est confirmée. Pour la première on se demande encore si on va te solliciter.
+Ho preso nota di entrambe le idee mentre parlavamo.|Solo la prima è confermata. Per la seconda stiamo ancora decidendo se chiederti una mano.|Solo la seconda è confermata. Per la prima stiamo ancora decidendo se chiederti una mano.
+
+before
+Here are the two things I mentioned.|We dropped the second one yesterday so only the first is still yours.|We dropped the first one yesterday so only the second is still yours.
+Hier sind die zwei Sachen, von denen ich dir erzählt habe.|Das Zweite haben wir gestern gestrichen, für dich bleibt nur das Erste.|Das Erste haben wir gestern gestrichen, für dich bleibt nur das Zweite.
+Voilà les deux choses dont je t'ai parlé.|On a laissé tomber la deuxième hier donc il ne te reste que la première.|On a laissé tomber la première hier donc il ne te reste que la deuxième.
+Ecco le due cose di cui ti parlavo.|Ieri abbiamo eliminato la seconda quindi ti resta solo la prima.|Ieri abbiamo eliminato la prima quindi ti resta solo la seconda.
+
+reply
+My phone sent you two messages in a row.|I meant to send the earlier one. The later one was a draft I meant to delete.|I meant to send the later one. The earlier one was a draft I meant to delete.
+Mein Handy hat dir zwei Nachrichten hintereinander geschickt.|Die frühere wollte ich dir schicken. Die spätere war ein Entwurf, den ich löschen wollte.|Die spätere wollte ich dir schicken. Die frühere war ein Entwurf, den ich löschen wollte.
+Mon téléphone t'a envoyé deux messages de suite.|Je voulais t'envoyer le premier. Le deuxième était un brouillon que je voulais effacer.|Je voulais t'envoyer le deuxième. Le premier était un brouillon que je voulais effacer.
+Il telefono ti ha mandato due messaggi di fila.|Volevo mandarti il primo. Il secondo era una bozza che volevo cancellare.|Volevo mandarti il secondo. Il primo era una bozza che volevo cancellare.
+
+clock
+I've just realised I gave you two different times.|I checked again. I had it right the first time and got it wrong the second.|I checked again. I had it right the second time and got it wrong the first.
+Mir fällt gerade auf, dass ich dir zwei verschiedene Uhrzeiten genannt habe.|Ich hab nachgeschaut. Beim ersten Mal lag ich richtig, beim zweiten falsch.|Ich hab nachgeschaut. Beim zweiten Mal lag ich richtig, beim ersten falsch.
+Je viens de voir que je t'ai donné deux horaires différents.|J'ai vérifié. J'avais raison la première fois et je me suis trompé la deuxième.|J'ai vérifié. J'avais raison la deuxième fois et je me suis trompé la première.
+Mi sono accorto che ti ho dato due orari diversi.|Ho controllato. Avevo ragione la prima volta e ho sbagliato la seconda.|Ho controllato. Avevo ragione la seconda volta e ho sbagliato la prima.
+
+calendar
+There are two versions in the family chat.|The bottom one is out of date. The top one agrees with the calendar.|The top one is out of date. The bottom one agrees with the calendar.
+Im Familienchat stehen zwei Versionen.|Die untere ist veraltet. Die obere stimmt mit dem Kalender überein.|Die obere ist veraltet. Die untere stimmt mit dem Kalender überein.
+Il y a deux versions dans la discussion de famille.|Celle du bas est périmée. Celle du haut correspond au calendrier.|Celle du haut est périmée. Celle du bas correspond au calendrier.
+Nella chat di famiglia ci sono due versioni.|Quella sotto è superata. Quella sopra coincide con il calendario.|Quella sopra è superata. Quella sotto coincide con il calendario.
+
+done
+Do you remember what we put on your list?|You took care of both last time. I only found the list today when I was clearing out my bag. Thanks again!
+Weißt du noch, was wir dir aufgeschrieben hatten?|Du hast letztes Mal beides erledigt. Ich hab den Zettel erst heute beim Ausräumen meiner Tasche wiedergefunden. Danke noch mal!
+Tu te souviens de ce qu'on avait mis sur ta liste ?|Tu t'es occupé des deux la dernière fois. Je viens de retrouver la liste en vidant mon sac. Encore merci !
+Ricordi cosa avevamo messo sulla tua lista?|Te ne sei già occupato l'altra volta, di tutte e due. Ho ritrovato il foglio solo oggi svuotando la borsa. Grazie ancora!
+
+off
+I originally had these two favours in mind.|We ended up dropping both. I thought I'd said so on the phone but I just remembered we got interrupted.
+Eigentlich wollte ich dich um zwei Gefallen bitten.|Wir haben beides wieder gestrichen. Ich dachte, das hätte ich dir am Telefon gesagt, aber wir wurden ja unterbrochen.
+À l'origine je voulais te demander deux services.|Finalement on a abandonné les deux. Je pensais te l'avoir dit au téléphone mais je viens de me rappeler qu'on nous a interrompus.
+All'inizio volevo chiederti due favori.|Alla fine abbiamo lasciato perdere entrambi. Pensavo di avertelo detto per telefono ma mi sono ricordato che ci hanno interrotto.
+
+unknown
+There were two times pencilled in on the back of my note.|We haven't settled on either of them. Both were just guesses when we wrote them down.
+Hinten auf meinem Zettel standen mit Bleistift zwei Uhrzeiten.|Wir haben uns noch auf keine davon festgelegt. Beide waren beim Aufschreiben nur geraten.
+Il y avait deux horaires au crayon au dos de la feuille.|On n'a retenu ni l'un ni l'autre pour le moment. On les avait écrits un peu au hasard.
+Sul retro del foglio c'erano due orari a matita.|Non abbiamo ancora scelto nessuno dei due. Erano soltanto due ipotesi quando li abbiamo scritti.
+
+old
+That reminds me of something I found in an old diary.|That entry is years old. It's funny how all the little details come back as soon as I see my own handwriting.
+Dazu fällt mir ein, was ich in einem alten Tagebuch gefunden habe.|Der Eintrag ist schon Jahre alt. Komisch, wie mir beim Anblick meiner eigenen Handschrift die ganzen Kleinigkeiten wieder einfallen.
+Ça me rappelle ce que j'ai retrouvé dans un vieux carnet.|Ça date d'il y a des années. C'est drôle comme les petits détails me reviennent dès que je vois mon écriture.
+Mi viene in mente una cosa che ho trovato in un vecchio diario.|L'ho scritto anni fa. È buffo come mi tornino in mente tutti i dettagli appena vedo la mia scrittura.
+
+late
+One thing I nearly forgot.|I meant to ask you this last time.|Oh, and before I put my phone away.|I nearly sent this without asking.
+Eine Sache hätte ich fast vergessen.|Das wollte ich dich schon letztes Mal fragen.|Ach, bevor ich das Handy weglege.|Fast hätte ich auf Senden gedrückt, ohne dich zu fragen.
+J'allais oublier une chose.|Je voulais déjà te le demander l'autre fois.|Ah, avant de ranger mon téléphone.|J'allais envoyer ce message sans te demander.
+Quasi dimenticavo una cosa.|Volevo già chiedertelo l'altra volta.|Ah, prima di mettere via il telefono.|Stavo per mandare il messaggio senza chiedertelo.
+
+changed
+I wrote this down after our call.|Then I looked at the wrong day and sent you this by mistake.|I've just checked and it's changed since we spoke.|I got that wrong. Here's the right time.
+Das hab ich nach unserem Telefonat aufgeschrieben.|Dann bin ich im Tag verrutscht und hab dir aus Versehen das hier geschickt.|Ich hab gerade nachgesehen, seit unserem Gespräch hat sich die Zeit geändert.|Da lag ich falsch. Hier ist die richtige Uhrzeit.
+J'ai noté ça après notre appel.|Ensuite j'ai regardé le mauvais jour et je t'ai envoyé ça par erreur.|Je viens de vérifier et ça a changé depuis notre appel.|Je me suis trompé. Voilà la bonne heure.
+Ho segnato questo dopo la telefonata.|Poi ho guardato il giorno sbagliato e ti ho mandato questo per errore.|Ho appena controllato e l'orario è cambiato da quando ci siamo sentiti.|Mi sono sbagliato. Ecco l'orario giusto.
+
+both
+I could use a hand with two things.|Both would make a real difference to me.|Thanks for offering to help.|Here's what I could use help with.
+Bei zwei Sachen könnte ich Hilfe gebrauchen.|Mit beidem würdest du mir sehr helfen.|Danke, dass du deine Hilfe angeboten hast.|Hier könnte ich deine Hilfe gebrauchen.
+J'aurais besoin d'un coup de main pour deux choses.|Les deux me rendraient vraiment service.|Merci de m'avoir proposé ton aide.|Voilà ce qui m'aiderait.
+Mi servirebbe una mano per due cose.|Mi faresti un gran favore con tutte e due.|Grazie di avermi offerto il tuo aiuto.|Ecco dove mi servirebbe una mano.
+first_alt
+This was my original list for you.|In the end it's just number one, not number two.|In the end it's just number two, not number one.
+So sah meine Liste für dich ursprünglich aus.|Jetzt ist es nur noch Nummer eins, Nummer zwei fällt weg.|Jetzt ist es nur noch Nummer zwei, Nummer eins fällt weg.
+C'était ma liste de départ pour toi.|Au final il reste juste le numéro un, on laisse tomber le deux.|Au final il reste juste le numéro deux, on laisse tomber le un.
+Questa era la lista iniziale per te.|Alla fine resta solo il numero uno, il due non serve più.|Alla fine resta solo il numero due, l'uno non serve più.
+
+cross_alt
+I found the scrap of paper you left by the kettle.|The ink ran where the mug was sitting. It's the lower line I crossed out, not the upper one.|The ink ran where the mug was sitting. It's the upper line I crossed out, not the lower one.
+Dein Zettel lag noch neben dem Wasserkocher.|Wo der Becher stand, ist die Tinte verlaufen. Ich hab die untere Zeile gestrichen, die obere gilt noch.|Wo der Becher stand, ist die Tinte verlaufen. Ich hab die obere Zeile gestrichen, die untere gilt noch.
+J'ai retrouvé ton bout de papier à côté de la bouilloire.|L'encre a coulé sous la tasse. C'est la ligne du bas que j'ai barrée, celle du haut reste valable.|L'encre a coulé sous la tasse. C'est la ligne du haut que j'ai barrée, celle du bas reste valable.
+Ho trovato il tuo foglietto accanto al bollitore.|Sotto la tazza si è sciolto l'inchiostro. Ho cancellato la riga sotto, quella sopra vale ancora.|Sotto la tazza si è sciolto l'inchiostro. Ho cancellato la riga sopra, quella sotto vale ancora.
+
+maybe_alt
+We talked about asking you for help with these.|There's still a question mark next to number two. We're counting on you for number one.|There's still a question mark next to number one. We're counting on you for number two.
+Wir hatten überlegt, dich hier um Hilfe zu bitten.|Hinter Nummer zwei steht noch ein Fragezeichen. Bei Nummer eins zählen wir auf dich.|Hinter Nummer eins steht noch ein Fragezeichen. Bei Nummer zwei zählen wir auf dich.
+On avait pensé te demander de l'aide pour ces deux choses.|Il reste un point d'interrogation à côté du numéro deux. On compte sur toi pour le numéro un.|Il reste un point d'interrogation à côté du numéro un. On compte sur toi pour le numéro deux.
+Avevamo pensato di chiederti aiuto per queste due cose.|Accanto al numero due c'è ancora un punto interrogativo. Per il numero uno contiamo su di te.|Accanto al numero uno c'è ancora un punto interrogativo. Per il numero due contiamo su di te.
+
+before_alt
+You asked which of my notes to go by.|Just the top one now. The one underneath no longer applies.|Just the bottom one now. The one above no longer applies.
+Du wolltest wissen, welcher meiner Zettel noch gilt.|Nur der obere. Der darunter ist inzwischen hinfällig.|Nur der untere. Der darüber ist inzwischen hinfällig.
+Tu voulais savoir lequel de mes mots était encore valable.|Celui du haut seulement. Celui du bas n'est plus d'actualité.|Celui du bas seulement. Celui du haut n'est plus d'actualité.
+Mi chiedevi quale dei miei appunti fosse ancora valido.|Solo quello sopra. Quello sotto non vale più.|Solo quello sotto. Quello sopra non vale più.
+
+reply_alt
+I copied my two messages here in the order I sent them.|The first was for you and the second was for someone else. Sorry about the mix-up.|The second was for you and the first was for someone else. Sorry about the mix-up.
+Hier stehen meine beiden Nachrichten in der Reihenfolge, in der ich sie verschickt habe.|Die erste war für dich und die zweite für jemand anderen. Tut mir leid, dass ich das verwechselt hab.|Die zweite war für dich und die erste für jemand anderen. Tut mir leid, dass ich das verwechselt hab.
+J'ai recopié mes deux messages dans l'ordre d'envoi.|Le premier était pour toi et le deuxième pour quelqu'un d'autre. Désolé pour la confusion.|Le deuxième était pour toi et le premier pour quelqu'un d'autre. Désolé pour la confusion.
+Ho copiato i due messaggi nell'ordine in cui li ho mandati.|Il primo era per te e il secondo per un'altra persona. Scusa per la confusione.|Il secondo era per te e il primo per un'altra persona. Scusa per la confusione.
+
+clock_alt
+Both times are still on my piece of paper.|The first is in my handwriting and the second in yours. You were right to question yours. Mine was correct.|The first is in my handwriting and the second in yours. You were right to question mine. Yours was correct.
+Auf meinem Zettel stehen noch beide Uhrzeiten.|Die erste ist von mir, die zweite von dir. Dein Zweifel an deiner Zeit war berechtigt. Meine stimmt.|Die erste ist von mir, die zweite von dir. Dein Zweifel an meiner Zeit war berechtigt. Deine stimmt.
+J'ai encore les deux horaires sur ma feuille.|J'ai écrit le premier et toi le deuxième. Tu avais raison de douter du tien. C'est le mien qui est bon.|J'ai écrit le premier et toi le deuxième. Tu avais raison de douter du mien. C'est le tien qui est bon.
+Ho ancora entrambi gli orari sul foglio.|Io ho scritto il primo e tu il secondo. Facevi bene a dubitare del tuo. Quello giusto è il mio.|Io ho scritto il primo e tu il secondo. Facevi bene a dubitare del mio. Quello giusto è il tuo.
+
+calendar_alt
+I've got a message from yesterday and one from today.|I pasted the new one above the old one. The time has changed.|I pasted the new one below the old one. The time has changed.
+Ich hab eine Nachricht von gestern und eine von heute.|Die neue hab ich über die alte kopiert. Die Uhrzeit hat sich geändert.|Die neue hab ich unter die alte kopiert. Die Uhrzeit hat sich geändert.
+J'ai un message d'hier et un autre d'aujourd'hui.|J'ai copié le nouveau au-dessus de l'ancien. L'heure a changé.|J'ai copié le nouveau au-dessous de l'ancien. L'heure a changé.
+Ho un messaggio di ieri e uno di oggi.|Ho incollato quello nuovo sopra quello vecchio. L'orario è cambiato.|Ho incollato quello nuovo sotto quello vecchio. L'orario è cambiato.
+
+done_alt
+I had to smile when I came across my reminders for you.|By the time I found them you'd already done both without a reminder from me. I'm grateful.
+Ich musste schmunzeln, als ich meine Erinnerungszettel für dich gefunden habe.|Bis dahin hattest du schon beides erledigt, ohne dass ich dich daran erinnern musste. Danke dir.
+J'ai souri en retrouvant les deux rappels que je voulais t'envoyer.|Quand je les ai retrouvés tu avais déjà tout fait sans que je te relance. Merci beaucoup.
+Mi è scappato un sorriso quando ho trovato i promemoria che volevo mandarti.|Quando li ho ritrovati avevi già fatto tutto senza bisogno di solleciti. Grazie di cuore.
+
+off_alt
+I had these written down for you earlier.|Both came off the list after lunch. Sorry my earlier message went out before I could change it.
+Heute früh hatte ich das hier für dich notiert.|Nach dem Mittagessen ist beides von der Liste geflogen. Die alte Nachricht war leider schon unterwegs.
+J'avais noté ça pour toi tout à l'heure.|On a rayé les deux après le déjeuner. Mon message était déjà parti quand j'ai voulu le corriger.
+Prima avevo annotato queste cose per te.|Dopo pranzo abbiamo tolto entrambe dalla lista. Purtroppo il messaggio era già partito quando ho provato a correggerlo.
+
+unknown_alt
+The notes on our phones disagree.|Neither time has been confirmed. I honestly can't tell which of us remembered it wrong.
+Unsere Handynotizen widersprechen sich.|Keine der beiden Zeiten ist bestätigt. Ich weiß wirklich nicht, wer von uns sich falsch erinnert.
+On n'a pas noté la même chose dans nos téléphones.|Aucune des deux heures n'est confirmée. Je ne sais vraiment pas qui de nous deux se trompe.
+Sui telefoni abbiamo annotato due cose diverse.|Nessuno dei due orari è confermato. Non saprei proprio dire chi dei due ricorda male.
+
+old_alt
+This turned up in the pocket of my winter coat.|It's from that time years ago when we still made little paper reminders for each other. I kept it for the drawing on the back.
+Das hier war in der Tasche von meinem Wintermantel.|Das ist noch von damals, als wir uns kleine Erinnerungszettel geschrieben haben. Wegen der Zeichnung auf der Rückseite hab ich ihn aufgehoben.
+J'ai trouvé ça dans la poche de mon manteau d'hiver.|Ça remonte à l'époque où on se laissait encore des petits mots pour ne rien oublier. Je l'ai gardé pour le dessin au dos.
+Ho trovato questo nella tasca del cappotto invernale.|Risale a quando ci lasciavamo ancora i bigliettini per ricordarci le cose. L'ho tenuto per il disegno sul retro.
+half
+Here's what we agreed on when we spoke.|I'd forgotten you'd already taken care of the second one. The first is all that's left for you.|I'd forgotten you'd already taken care of the first one. The second is all that's left for you.
+Das hier hatten wir besprochen.|Ich hatte ganz vergessen, dass du das Zweite schon erledigt hast. Für dich bleibt nur das Erste.|Ich hatte ganz vergessen, dass du das Erste schon erledigt hast. Für dich bleibt nur das Zweite.
+Voilà les deux choses dont on avait convenu.|J'avais oublié que tu avais déjà fait la deuxième. Il ne te reste que la première.|J'avais oublié que tu avais déjà fait la première. Il ne te reste que la deuxième.
+Queste erano le due cose che avevamo concordato.|Avevo dimenticato che avevi già fatto la seconda. Ti resta solo la prima.|Avevo dimenticato che avevi già fatto la prima. Ti resta solo la seconda.
+
+half_alt
+I had both these things on the page I sent this morning.|Thanks for doing number two so quickly. I'm still counting on you for number one.|Thanks for doing number one so quickly. I'm still counting on you for number two.
+Auf dem Blatt von heute Morgen stand noch beides.|Danke, dass du Nummer zwei so schnell erledigt hast. Bei Nummer eins zähle ich noch auf dich.|Danke, dass du Nummer eins so schnell erledigt hast. Bei Nummer zwei zähle ich noch auf dich.
+Sur la feuille que je t'ai envoyée ce matin il y avait encore les deux.|Merci d'avoir réglé le deuxième point si vite. Je compte toujours sur toi pour le premier.|Merci d'avoir réglé le premier point si vite. Je compte toujours sur toi pour le deuxième.
+Sul foglio che ti ho mandato stamattina c'erano ancora tutte e due le cose.|Grazie per aver fatto così in fretta la seconda. Per la prima conto ancora su di te.|Grazie per aver fatto così in fretta la prima. Per la seconda conto ancora su di te.

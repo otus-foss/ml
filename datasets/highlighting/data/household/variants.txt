@@ -1,0 +1,149 @@
+[window]
+Could you get a photo of the bottom hinge to the glazier by @?|Please keep the bedroom window closed until #.|On @ the earliest the glazier can arrive is just after #.
+Kannst du der Glaserei bis @ ein Bild vom unteren Scharnier schicken?|Bitte öffne das Schlafzimmerfenster nicht vor # Uhr.|Am @ kommt die Glaserei frühestens kurz nach # Uhr.
+Tu pourrais faire parvenir au vitrier une photo de la charnière du bas avant le @ ?|N'ouvre pas la fenêtre de la chambre avant #.|Le @, le vitrier arrivera au plus tôt juste après #.
+Riesci a far avere al vetraio una foto della cerniera in basso entro il @?|Per favore non aprire la finestra della camera prima delle #.|Il @ il vetraio arriva al più presto poco dopo le #.
+
+[dishwasher]
+Before @, can you check what shape the axle is?|Please don't order % replacement wheels unless they come to less than CHF ~ in total.|Spare parts go back on the shelf after % days.
+Kannst du vor dem @ nachsehen, welche Form die Achse hat?|Bitte bestell die % Ersatzrollen nur bei einem Gesamtpreis unter ~ Franken.|Nach % Tagen kommen reservierte Ersatzteile wieder ins Regal.
+Avant le @, tu peux regarder quelle forme a l'axe ?|Ne commande les % roulettes que si l'ensemble revient à moins de ~ francs.|Au bout de % jours, les pièces réservées sont remises en rayon.
+Prima del @ controlli che forma ha il perno?|Per favore ordina le % rotelle solo per un totale inferiore a ~ franchi.|Dopo % giorni i ricambi prenotati tornano sullo scaffale.
+
+[latch]
+Can you arrange for the caretaker to check the latch on @?|After #, could you make a recording of the noise from inside?|A visit from the locksmith after # costs CHF ~.
+Kannst du den Hauswart fragen, ob er am @ die Türfalle prüfen kann?|Könntest du nach # Uhr eine Tonaufnahme von drinnen machen?|Für einen Einsatz nach # Uhr verlangt der Schlüsseldienst ~ Franken.
+Tu peux voir avec le concierge pour qu'il examine le loquet le @ ?|Après #, tu pourrais enregistrer le bruit depuis l'intérieur ?|Le déplacement du serrurier coûte ~ francs après #.
+Puoi accordarti col custode per un controllo dello scrocco il @?|Dopo le # riesci a registrare il rumore da dentro?|L'uscita del fabbro dopo le # costa ~ franchi.
+
+[tap]
+Please measure the width of the tap base in millimetres by @.|Could you bring back % seals if they have our size at the hardware shop?|Parts are included in the plumber's CHF ~ estimate.
+Kannst du bis @ die Breite des Hahnsockels in Millimetern messen?|Bringst du % Dichtungen mit, wenn es im Baumarkt unsere Grösse gibt?|Im Angebot des Sanitärs über ~ Franken ist das Material schon drin.
+Tu mesures la largeur du pied du robinet en millimètres d'ici le @ ?|Tu peux rapporter % joints si la quincaillerie a notre taille ?|Les ~ francs du devis du plombier comprennent les pièces.
+Mi misuri la larghezza della base del rubinetto in millimetri entro il @?|Mi porti % guarnizioni se in ferramenta trovi la misura giusta?|I pezzi sono compresi nei ~ franchi del preventivo.
+
+[blind]
+Can you check the receipt for the installation date before @?|Please have the sill empty by the time the fitter comes at #.|We need % metres of space on the floor in front of the window for the fitter.
+Schaust du vor dem @ auf der Rechnung nach dem Einbaudatum?|Bitte mach die Fensterbank bis zum Besuch des Monteurs um # Uhr frei.|Vor dem Fenster müssen % Meter Boden für den Monteur frei bleiben.
+Tu peux regarder la date de pose sur la facture avant le @ ?|Il faudrait que tu libères le rebord de la fenêtre pour la visite du storiste à #.|Il faut laisser % mètres au sol devant la fenêtre pour le storiste.
+Mi controlli la data di montaggio sulla fattura prima del @?|Per favore sgombera il davanzale per la visita del tecnico delle #.|Davanti alla finestra devono restare liberi % metri per il tecnico.
+
+[laundry]
+Could you get us a laundry slot after # on @?|Please pass our drying time on to the people upstairs.|Drying slots on @ are limited to % hours each.
+Kriegst du für uns am @ einen Waschgang nach # Uhr reserviert?|Gib unsere Trockenzeit bitte an die Leute über uns weiter.|Am @ ist der Trockenraum pro Haushalt höchstens % Stunden buchbar.
+Tu peux nous trouver un créneau de lessive après # le @ ?|Préviens les gens du dessus de notre horaire au séchoir.|Le @, chaque réservation du séchoir est limitée à % heures.
+Ci prenoti un turno in lavanderia dopo le # del @?|Avvisa quelli di sopra del nostro orario allo stenditoio.|Il @ ogni famiglia può prenotare lo stenditoio per un massimo di % ore.
+
+[guestroom]
+Could you book % nights in the guest room from @?|Can you bring the extra duvet down from the attic by #?|For the key we owe a cash deposit of CHF ~.
+Kannst du uns ab dem @ für % Nächte das Gästezimmer buchen?|Holst du die zweite Bettdecke bis # Uhr vom Dachboden runter?|Für den Schlüssel sind ~ Franken Kaution in bar fällig.
+Tu peux nous bloquer % nuits dans la chambre d'amis à partir du @ ?|Tu descendrais la deuxième couette du grenier d'ici # ?|Il faut laisser ~ francs en espèces comme caution pour la clé.
+Riesci a bloccare la camera degli ospiti per % notti dal @?|Mi porti giù l'altro piumone dal solaio entro le #?|Per la chiave serve un deposito di ~ franchi in contanti.
+
+[courtyard]
+Please reserve the common room as a wet weather option for @.|Can you count the vegetarian meals we need by # today?|We're eating in the courtyard at # on @.
+Reservierst du uns für den @ den Gemeinschaftsraum als Regenvariante?|Kannst du bis heute um # Uhr zählen, wie viele Leute vegetarisch essen?|Wir essen am @ um # Uhr im Hof.
+Tu peux réserver la salle commune pour le @ au cas où il pleuvrait ?|Tu peux compter les repas végétariens à prévoir avant # aujourd'hui ?|On mange dans la cour le @ à #.
+Puoi prenotare la sala comune per il @ come alternativa in caso di pioggia?|Mi conti i pasti vegetariani entro le # di oggi?|Ci troviamo a cena in cortile alle # del @.
+
+[workbench]
+Can you reserve the workbench for % hours on @?|Would you ask next door to lend us the narrow scraper before #?|No power tools in the workshop after #.
+Kannst du die Werkbank am @ für % Stunden reservieren?|Fragst du vor # Uhr nebenan, ob wir den schmalen Schaber leihen können?|Nach # Uhr sind Elektrowerkzeuge in der Werkstatt verboten.
+Tu pourrais réserver l'établi pour % heures le @ ?|Tu demanderais aux voisins de nous prêter le grattoir étroit avant # ?|Les outils électriques sont interdits à l'atelier après #.
+Prenoti il banco da lavoro per % ore il @?|Prima delle # puoi chiedere ai vicini di prestarci il raschietto stretto?|In laboratorio niente attrezzi elettrici dopo le #.
+
+[terrace]
+Could you look up the terrace bookings for @?|If it clears up, can you take % blankets up to the roof?|Even at weekends we have to be off the roof by #.
+Kannst du die Reservierungen für die Dachterrasse am @ nachsehen?|Wenn der Himmel aufreisst, nimmst du % Decken mit aufs Dach?|Auch am Wochenende müssen wir bis # Uhr vom Dach sein.
+Tu peux consulter les réservations du toit pour le @ ?|Si le ciel se dégage, tu montes % couvertures sur le toit ?|Même le week-end, il faut quitter le toit avant #.
+Puoi verificare le prenotazioni della terrazza per il @?|Se si apre il cielo, porti % coperte sul tetto?|Anche nel fine settimana dobbiamo lasciare il tetto entro le #.
+
+[pantry]
+If % bags of oats come to less than CHF ~ altogether, could you buy them?|Can you date the open bag of flour today?|The pantry order won't arrive before # on @.
+Falls % Beutel Haferflocken zusammen unter ~ Franken kosten, bringst du sie mit?|Kannst du die angebrochene Mehlpackung mit dem heutigen Datum versehen?|Die Vorräte werden am @ frühestens um # Uhr geliefert.
+Si les % sachets de flocons coûtent moins de ~ francs en tout, tu les prends ?|Tu peux mettre la date d'aujourd'hui sur la farine entamée ?|La commande pour le garde-manger arrivera au plus tôt à # le @.
+Se % sacchetti di avena vengono meno di ~ franchi in tutto, li prendi?|Puoi mettere la data di oggi sulla farina già aperta?|L'ordine per la dispensa non arriva prima delle # del @.
+
+[soap]
+Can you drop the % empties at the refill shop by @?|Please don't choose a scented soap, even for a discount.|A full crate earns us a refund of CHF ~.
+Gibst du bis @ die % Leerflaschen im Nachfüllladen ab?|Bitte wähl auch bei einem Rabatt keine parfümierte Seife.|Pro voller Kiste gibt es ~ Franken zurück.
+Tu peux déposer les % bouteilles vides au magasin de vrac d'ici le @ ?|Ne choisis pas de savon parfumé, même en promotion.|Chaque caisse pleine nous vaut un remboursement de ~ francs.
+Lasci le % bottiglie vuote al negozio di sfusi entro il @?|Non scegliere sapone profumato nemmeno se è in offerta.|Per ogni cassetta piena ci tornano ~ franchi.
+
+[paper]
+By @, could you put in an order for % reams of smooth A4?|Please put the rough paper with the drawing supplies by #.|Orders of CHF ~ or less still incur a delivery fee.
+Bestellst du uns bis @ bitte % Packungen glattes Papier im Format A4?|Kannst du das raue Papier bis # Uhr zum Zeichenmaterial legen?|Bis einschliesslich ~ Franken Bestellwert fallen Versandkosten an.
+D'ici le @, tu peux passer commande de % ramettes de papier lisse A4 ?|Tu mettrais le papier rugueux avec le matériel de dessin avant # ?|Les frais de port restent dus pour toute commande de ~ francs ou moins.
+Entro il @ puoi fare un ordine di % risme di carta liscia A4?|Metti la carta ruvida con il materiale da disegno entro le #?|Per ordini fino a ~ franchi compresi si paga la consegna.
+
+[seedlings]
+Can you pick up % bags of soil without peat on @?|If the bill comes to more than CHF ~, please ask for a receipt.|Our nursery pickup deadline is # on @.
+Kannst du am @ bitte % Säcke Erde ohne Torf abholen?|Wenn der Einkauf mehr als ~ Franken kostet, frag bitte nach einer Quittung.|Abholfrist in der Gärtnerei ist am @ um # Uhr.
+Tu récupères % sacs de terreau sans tourbe le @ ?|Si la note dépasse ~ francs, pense à demander un reçu.|À la pépinière, le retrait se fait au plus tard le @ à #.
+Riesci a ritirare % sacchi di terriccio senza torba il @?|Se il totale supera ~ franchi chiedi lo scontrino, per favore.|Il termine per il ritiro al vivaio è il @ alle #.
+
+[coffee]
+Could you keep % bags of beans unground for the shared kitchen?|Please stop the regular ground coffee order before @.|We have until # on @ to join the group order.
+Kannst du für die Gemeinschaftsküche % Beutel ungemahlene Bohnen zurücklegen?|Beende bitte vor dem @ das Abo für gemahlenen Kaffee.|An der Sammelbestellung können wir uns bis zum @ um # Uhr beteiligen.
+Tu pourrais garder % paquets de grains entiers pour la cuisine commune ?|Arrête la livraison régulière de café moulu avant le @.|On peut participer à la commande groupée jusqu'au @ à #.
+Tieni da parte % pacchi di caffè in grani per la cucina comune?|Per favore interrompi la fornitura di caffè macinato prima del @.|Possiamo aderire all'ordine collettivo entro le # del @.
+
+[crates]
+Could the new neighbours borrow % of our folding crates on @?|Can you get the labels off the spare lids by #?|We get the crates back after # on ^.
+Kannst du den neuen Nachbarn am @ mit % Klappkisten aushelfen?|Entfernst du die Etiketten auf den Ersatzdeckeln bis # Uhr?|Die Kisten kommen am ^ nach # Uhr wieder zu uns.
+Tu peux laisser % de nos caisses pliantes aux nouveaux voisins le @ ?|Tu peux retirer les étiquettes des couvercles de rechange avant # ?|On récupère les caisses après # le ^.
+Puoi dare in prestito % delle nostre casse pieghevoli ai nuovi vicini il @?|Mi togli le etichette dai coperchi di riserva entro le #?|Riavremo le casse dopo le # del ^.
+
+[cart]
+Can you meet them at the side gate for the cart before #?|Please get the pump back to its owner no later than @.|The weight limit for the handcart is ~ kg.
+Kannst du den Wagen vor # Uhr am Seitentor entgegennehmen?|Bring dem Besitzer die Pumpe bitte spätestens am @ zurück.|Die Gewichtsgrenze für den Handwagen liegt bei ~ kg.
+Tu récupères la charrette près du portail de côté avant # ?|Rapporte la pompe à son propriétaire au plus tard le @.|La limite de poids de la charrette est fixée à ~ kg.
+Puoi passare a prendere il carretto al cancello laterale prima delle #?|Riporta la pompa al proprietario al più tardi il @.|Il limite di carico per il carretto è di ~ kg.
+
+[chairs]
+Could you tell the choir they can use % of our folding chairs on @?|Can you put the rubber feet on before taking the chairs down?|They're picking up the chairs at # by the rear door.
+Sagst du dem Chor, dass er am @ von uns % Klappstühle haben kann?|Kannst du vor dem Runtertragen noch die Gummifüsse anbringen?|Um # Uhr holen sie die Stühle an der Hintertür ab.
+Tu peux dire à la chorale qu'on lui prête % chaises pliantes pour le @ ?|Tu peux fixer les patins avant de descendre les chaises ?|Ils viennent chercher les chaises à # à la porte de derrière.
+Dici al coro che può usare % delle nostre sedie pieghevoli il @?|Riesci a montare i piedini di gomma prima di portare giù le sedie?|Passano a prendere le sedie alle # alla porta sul retro.
+
+[tent]
+Can you check how many tent pegs we have before @?|Please don't hang the flysheet out unless the weather stays dry.|The deadline for returning the tent is @ at #.
+Kannst du vor dem @ nachzählen, wie viele Zeltheringe da sind?|Häng das Überzelt bitte nur bei trockenem Wetter raus.|Das Zelt muss spätestens am @ um # Uhr zurück sein.
+Tu pourrais vérifier le nombre de piquets avant le @ ?|Ne sors le double toit pour l'aérer que s'il fait sec.|La date limite pour rapporter la tente est le @ à #.
+Verifichi quanti picchetti ci sono prima del @?|Stendi il telo esterno all'aperto solo se non piove.|La tenda va restituita entro le # del @.
+
+[sewing]
+Before @, can you fill % bobbins with white cotton?|Please return the pedal to the side pocket when you're done sewing.|Pickup for the sewing machine is on @ at #.
+Kannst du vor dem @ bitte % Spulen mit weissem Garn füllen?|Wenn du mit dem Nähen fertig bist, steck das Pedal bitte wieder ins Seitenfach.|Abholung der Nähmaschine ist am @ um # Uhr.
+Avant le @, tu peux garnir % canettes de coton blanc ?|Une fois la couture finie, range la pédale dans la poche de côté.|La machine à coudre sera reprise le @ à #.
+Prima del @ riesci a riempire % bobine di filo bianco?|Quando hai finito di cucire rimetti il pedale nella tasca di lato.|Il ritiro della macchina da cucire è previsto per il @ alle #.
+
+[compost]
+Could you take the kitchen scraps out before #?|Please use newspaper to line the spare bin and avoid plastic entirely.|There's no access to the compost area on @.
+Bringst du die Küchenabfälle vor # Uhr raus?|Nimm zum Auslegen des Reserveeimers bitte Zeitungspapier und auf keinen Fall Plastik.|Am @ ist der Kompostplatz nicht zugänglich.
+Tu peux sortir les déchets de cuisine avant # ?|Utilise du journal pour le fond du seau de rechange et évite tout plastique.|Le @, aucun accès au compost ne sera possible.
+Porti fuori gli scarti di cucina prima delle #?|Usa giornali per il fondo del secchiello di scorta ed evita del tutto la plastica.|Il @ non si potrà accedere alla compostiera.
+
+[library]
+Could you get all % picture books back to the library by @?|If there's no reservation on the atlas, would you extend the loan?|On @, returns through the library slot end at #.
+Bringst du alle % Bilderbücher bis @ zur Bibliothek zurück?|Falls keine Vormerkung vorliegt, kannst du die Leihfrist für den Atlas verlängern?|Am @ sind Rückgaben über die Klappe nur bis # Uhr möglich.
+Tu peux rapporter les % albums à la bibliothèque d'ici le @ ?|Si l'atlas n'est pas réservé, tu peux prolonger le prêt ?|Le @, les retours par la trappe s'arrêtent à #.
+Riesci a riportare in biblioteca i % libri illustrati entro il @?|Se non ci sono prenotazioni per l'atlante, puoi prolungare il prestito?|Il @ si può usare lo sportello dei resi solo fino alle #.
+
+[cardboard]
+Can you make % tied bundles of flat cardboard by @?|Please don't put any waxed boxes in with the paper.|On @ the cardboard pickup is before #.
+Schaffst du es, die flachen Kartons bis @ in % Bündel zu schnüren?|Bitte pack keine beschichteten Schachteln zum Altpapier.|Am @ wird der Karton vor # Uhr abgeholt.
+Tu peux ficeler les cartons à plat en % paquets d'ici le @ ?|Garde les cartons cirés à part du papier à recycler.|Le @, les cartons seront ramassés avant #.
+Mi fai % pacchi di cartone appiattito legati con lo spago entro il @?|Tieni i cartoni cerati separati dalla carta da riciclare.|Il @ il ritiro del cartone avviene prima delle #.
+
+[bottles]
+Could you take % crates back to the drinks shop before #?|Can you file yesterday's refund voucher with the picnic receipts by @?|Each full crate is worth CHF ~ in deposit money.
+Schaffst du es, vor # Uhr % Kisten zum Getränkeladen zurückzubringen?|Heftest du den Pfandbon von gestern bis @ zu den Picknickbelegen?|Pro voller Kiste gibt es ~ Franken Pfand zurück.
+Tu peux rendre % caisses au marchand de boissons avant # ?|Tu ranges le bon de consigne d'hier avec les reçus du pique-nique d'ici le @ ?|La consigne est de ~ francs pour chaque caisse complète.
+Riesci a riportare % cassette al negozio di bevande prima delle #?|Metti il buono del reso di ieri con le ricevute del picnic entro il @?|Per ogni cassetta completa ci spettano ~ franchi di deposito.
+
+[linen]
+Please have % clean towels ready for the shelter by @.|Can you take out anything with metal clips or dangling threads?|On @ we have until # to drop linen off at the shelter.
+Kannst du bis @ bitte % saubere Handtücher fürs Tierheim bereitlegen?|Sortierst du alle Teile mit Metallklammern oder losen Fäden aus?|Am @ können wir bis # Uhr Wäsche im Tierheim abgeben.
+Tu peux mettre % serviettes propres de côté pour le refuge d'ici le @ ?|Pourrais-tu retirer les articles avec des attaches métalliques ou des fils qui pendent ?|Le @, on a jusqu'à # pour déposer le linge au refuge.
+Mi prepari % asciugamani puliti per il rifugio entro il @?|Puoi scartare i pezzi con fermagli metallici o fili penzolanti?|Il @ possiamo portare la biancheria al rifugio entro le #.

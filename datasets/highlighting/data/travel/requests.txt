@@ -1,0 +1,299 @@
+# cycle-train
+Can you get a bicycle space on the {time} departure?|The conductor needs the tandem's length and width from you
+Bekommst du einen Radplatz für die Abfahrt um {time} Uhr?|Gib dem Zugpersonal Länge und Breite des Tandems durch
+Tu peux réserver un emplacement vélo pour le départ de {time} ?|Indique au contrôleur la longueur et la largeur du tandem
+Riesci a bloccare un posto bici per la partenza delle {time}?|Comunica al capotreno lunghezza e larghezza del tandem
+
+# night-key
+If you'll be there later than {time}, let the inn know|Could you get a spare key to the other room?
+Falls du später als {time} Uhr da bist, gib dem Gasthof Bescheid|Besorgst du einen Ersatzschlüssel fürs andere Zimmer?
+Si tu arrives après {time}, avertis l'auberge|Tu peux obtenir un double pour l'autre chambre ?
+Se arrivi dopo le {time} avverti la locanda|Ti fai dare una chiave in più per l'altra stanza?
+
+# ferry-van
+How tall is the van including the roof box?|Could you book the trailer onto the ferry for {date}?
+Wie hoch ist der Wagen samt Dachbox?|Buchst du den Anhänger für die Fähre am {date} dazu?
+Quelle est la hauteur du fourgon avec le coffre de toit ?|Tu peux inscrire la remorque sur le ferry du {date} ?
+Quanto è alto il furgone con il box montato?|Puoi includere il rimorchio nella prenotazione del traghetto del {date}?
+
+# missed-connection
+Can you confirm the new flight no later than {time}?|Use the original hotel receipt to recover the {price}
+Sagst du den neuen Flug spätestens um {time} Uhr zu?|Fordere die {price} mit der Originalquittung des Hotels zurück
+Tu peux confirmer le nouveau vol au plus tard à {time} ?|Utilise le reçu original de l'hôtel pour récupérer les {price}
+Confermi il nuovo volo entro le {time}?|Usa la ricevuta originale dell'albergo per ottenere il rimborso di {price}
+
+# car-hire
+We need the extra driver on the contract before pickup|Can you arrange to return the car at {time} on {date}?
+Vor der Abholung muss der zweite Fahrer im Vertrag stehen|Kannst du die Rückgabe für den {date} um {time} Uhr vereinbaren?
+Le deuxième conducteur doit figurer au contrat avant le retrait|Tu peux fixer le retour au {date} à {time} ?
+Il secondo conducente va inserito nel contratto prima del ritiro|Puoi concordare la restituzione per il {date} alle {time}?
+
+# sleeper
+Could you get a bottom berth for {date}?|Don't spend the extra {price} unless the compartment is ours alone
+Bekommst du für den {date} eine Liege unten?|Zahl die zusätzlichen {price} nicht, wenn wir das Abteil teilen müssen
+Tu peux obtenir une couchette en bas pour le {date} ?|Ne verse pas les {price} supplémentaires si on doit partager le compartiment
+Puoi riservare una cuccetta inferiore per il {date}?|Non pagare i {price} in più se dobbiamo dividere lo scompartimento
+
+# shuttle
+The driver needs our train number by {time}|Can you arrange a seat for the child on the {date} shuttle?
+Der Fahrer braucht bis {time} Uhr unsere Zugnummer|Kümmerst du dich für den {date} um einen Kindersitz im Kleinbus?
+Il faut transmettre notre numéro de train au chauffeur avant {time}|Tu peux prévoir un siège enfant dans la navette du {date} ?
+L'autista deve avere il numero del treno entro le {time}|Puoi procurare un seggiolino per la corsa del {date}?
+
+# hotel-split
+Can you get both bookings linked before {date}?|If we switch rooms, drop the luggage at the desk by {time}
+Kannst du die Buchungen vor dem {date} verbinden lassen?|Falls wir umziehen, bring die Koffer bis {time} Uhr zum Empfang
+Tu peux faire regrouper les réservations avant le {date} ?|Si on change de chambre, laisse les valises à l'accueil avant {time}
+Puoi far unire le prenotazioni prima del {date}?|Se cambiamo stanza porta le valigie alla reception entro le {time}
+
+# river-landing
+Could you get the taxi to meet us on the east bank at {time}?|The walkers need the updated map before {date}
+Kann das Taxi uns um {time} Uhr am Ostufer abholen?|Die Wandergruppe braucht die aktuelle Karte vor dem {date}
+Tu peux faire venir le taxi sur la rive est à {time} ?|Il faut transmettre le plan corrigé aux marcheurs avant le {date}
+Puoi farci venire a prendere dal taxi sulla riva est alle {time}?|Agli escursionisti serve la nuova mappa prima del {date}
+
+# lift-access
+Can you get someone to help with the change on {date}?|If the lift is still broken, rebook for {time}
+Organisierst du Hilfe beim Umsteigen am {date}?|Falls der Aufzug noch kaputt ist, buch auf {time} Uhr um
+Tu peux prévoir de l'aide pour le changement du {date} ?|Si l'ascenseur est encore en panne, passe au train de {time}
+Puoi organizzare un aiuto per la coincidenza del {date}?|Se l'ascensore è ancora rotto passa al treno delle {time}
+
+# replacement-coach
+Could you make sure there's room for the cello on the bus?|Rebook the second leg for {later}
+Kannst du im Bus Platz für das Cello sichern?|Buch die zweite Etappe auf {later} Uhr um
+Tu peux faire garder une place pour le violoncelle dans le car ?|Reporte la deuxième partie du trajet à {later}
+Puoi assicurarti che sul bus ci sia posto per il violoncello?|Sposta la seconda tratta alle {later}
+
+# apartment-deposit
+Before you sign, record the scratch on the inventory|Can you put down the {price} deposit by {date}?
+Vermerke den Kratzer vor dem Unterschreiben im Protokoll|Kannst du die Kaution von {price} bis zum {date} hinterlegen?
+Avant de signer, signale la rayure dans l'état des lieux|Tu peux déposer les {price} de caution avant le {date} ?
+Prima della firma fai annotare il graffio sul verbale|Puoi pagare la cauzione di {price} entro il {date}?
+
+# airport-bags
+If we change hotels before {date}, tell the courier where to deliver|Can you claim the {price} for clothes by {date}?
+Falls wir vor dem {date} umziehen, nenn dem Kurier das neue Hotel|Kannst du die {price} für Kleidung bis zum {date} geltend machen?
+Si on change d'hôtel avant le {date}, préviens le livreur|Tu peux réclamer les {price} de vêtements avant le {date} ?
+Se cambiamo albergo prima del {date} avvisa il corriere|Puoi chiedere i {price} per i vestiti entro il {date}?
+
+# ski-pass
+Can you add the second valley for no more than {price} extra?|Move the rental for {date} down to the village
+Kannst du das zweite Tal für höchstens {price} dazubuchen?|Verlege die Skimiete am {date} ins Dorf
+Tu peux ajouter la deuxième vallée pour un supplément maximum de {price} ?|Déplace la location du {date} au village
+Puoi aggiungere la seconda valle per un massimo di {price} in più?|Trasferisci il noleggio del {date} in paese
+
+# rail-refund
+Could you forward a scan of the punched ticket by {date}?|Take the {price} in cash, not as credit
+Leitest du bis zum {date} einen Scan der gelochten Fahrkarte weiter?|Lass dir die {price} auszahlen, nicht gutschreiben
+Tu peux transmettre un scan du billet poinçonné avant le {date} ?|Prends les {price} en espèces et pas en avoir
+Puoi inoltrare una scansione del biglietto forato entro il {date}?|Prendi i {price} in contanti, non come credito
+
+# sailing-course
+Can you secure the marina bed for {date}?|The sailing school needs your suit size before {date}
+Sicherst du den Schlafplatz am Hafen für den {date}?|Die Segelschule braucht vor dem {date} deine Anzuggröße
+Tu peux retenir le lit au port pour le {date} ?|Il faut donner ta taille de combinaison à l'école avant le {date}
+Puoi bloccare il letto al porto per il {date}?|Alla scuola serve la tua taglia per la muta prima del {date}
+
+# pet-cabin
+Will you put the dog on our cabin list for {date}?|Wait for cabin confirmation before releasing the kennel
+Trägst du den Hund für den {date} in die Kabinenliste ein?|Warte mit der Freigabe des Zwingers bis zur Kabinenbestätigung
+Tu peux inscrire le chien dans notre cabine du {date} ?|Attends la confirmation de la cabine avant de libérer la place au chenil
+Puoi registrare il cane nella nostra cabina del {date}?|Aspetta la conferma della cabina prima di liberare il posto al canile
+
+# bike-tour
+Can you put the next inn's name on both bags?|If the path floods, switch to the shorter ride on {date}
+Schreibst du auf beide Taschen den Namen der nächsten Pension?|Bei Hochwasser nimm am {date} die kürzere Route
+Tu peux mettre le nom de la prochaine pension sur les deux sacs ?|Si la piste est inondée, passe au trajet court pour le {date}
+Puoi mettere il nome della prossima pensione su tutte e due le borse?|Se la pista si allaga scegli il giro corto per il {date}
+
+# island-weather
+Keep two places on the boat until {time} as a fallback if the flight is cancelled|If neither service runs, can you extend the hotel stay by one night?
+Halte bei möglichem Flugausfall bis {time} Uhr zwei Fährplätze in Reserve|Kannst du das Hotel um eine Nacht verlängern, falls beides ausfällt?
+Garde deux places sur le bateau jusqu'à {time} en cas d'annulation du vol|Si les deux liaisons sont coupées, tu peux prolonger le séjour d'une nuit ?
+Tieni due posti sul traghetto fino alle {time} in caso di cancellazione del volo|Se saltano entrambi i collegamenti puoi prolungare il soggiorno di una notte?
+
+# group-hostel
+Could you give back any spare beds by {date}?|The kitchen needs a firm number for breakfast by {time}
+Gibst du bis zum {date} die übrigen Betten zurück?|Die Küche braucht bis {time} Uhr die genaue Zahl der Frühstücksgäste
+Tu peux rendre les lits en trop avant le {date} ?|La cuisine a besoin du nombre exact de petits déjeuners avant {time}
+Puoi restituire i letti in più entro il {date}?|Alla cucina serve il numero esatto delle colazioni entro le {time}
+
+# airport-parking
+Can you put the new plate number on the parking reservation?|If the flight home changes, keep the space until {later}
+Trägst du das neue Kennzeichen in die Parkreservierung ein?|Falls sich der Rückflug ändert, behalte den Platz bis {later} Uhr
+Tu peux mettre la nouvelle plaque sur la réservation du parking ?|Si le vol retour change, garde la place jusqu'à {later}
+Puoi inserire la nuova targa nella prenotazione del parcheggio?|Se cambia il volo di ritorno tieni il posto fino alle {later}
+
+# museum-slot
+Can you get us into the museum at {time} on {date}?|Only order an audio guide for someone without a phone
+Bekommst du für uns am {date} um {time} Uhr einen Termin im Museum?|Bestell nur für Leute ohne Handy einen Audioguide
+Tu peux nous réserver l'entrée au musée le {date} à {time} ?|Ne prends un audioguide que pour les personnes sans téléphone
+Ci prenoti il museo per il {date} alle {time}?|Prendi le audioguide solo per chi non ha il telefono
+
+# hut-route
+If the pass stays shut, book us into the lower hut instead|Can you arrange lunch bags for {date}?
+Falls der Pass zu bleibt, buch uns auf die untere Hütte um|Kannst du für den {date} Lunchpakete organisieren?
+Si le col reste fermé, réserve plutôt au refuge du bas|Tu peux prévoir les pique-niques du {date} ?
+Se il passo resta chiuso prenota invece il rifugio più basso|Puoi organizzare i pranzi al sacco per il {date}?
+
+# coach-border
+Can you fix the surname on the manifest by {date}?|If there's no charge, get us two seats together on the lower deck
+Korrigierst du den Nachnamen in der Liste bis zum {date}?|Wenn es nichts kostet, nimm unten zwei Plätze nebeneinander
+Tu peux rectifier le nom sur la liste avant le {date} ?|Si c'est gratuit, prends deux sièges voisins en bas
+Puoi sistemare il cognome sull'elenco entro il {date}?|Se non costa nulla prendi due posti vicini al piano di sotto
+
+# early-departure
+Could you arrange a breakfast bag by {later} the night before we leave?|Pay for the room while the night desk is still open
+Bestellst du das Frühstückspaket bis {later} Uhr am Vorabend der Abreise?|Zahl das Zimmer, solange die Nachtrezeption noch offen ist
+Tu peux réserver le petit déjeuner à emporter avant {later} la veille du départ ?|Paie la chambre tant que la réception de nuit est ouverte
+Puoi prenotare la colazione al sacco entro le {later} della sera prima di partire?|Paga la camera mentre la reception notturna è ancora aperta
+
+# canal-hire
+Could you get a slot at the lock for {time}?|We need another name for the steering lesson on {date}
+Bekommst du einen Schleusentermin um {time} Uhr?|Für die Einweisung am {date} fehlt uns noch ein zweiter Name
+Tu peux obtenir un créneau à l'écluse pour {time} ?|Il nous manque un deuxième nom pour le cours de pilotage du {date}
+Ci prenoti la chiusa per le {time}?|Ci serve un secondo nome per la lezione di guida del {date}
+
+# ticket-name
+Can you change the ticket holder to our guest before {date}?|Pick the bands up from reception after {time}
+Kannst du die Karte vor dem {date} auf unseren Gast übertragen?|Hol die Bänder nach {time} Uhr am Empfang ab
+Tu peux transférer le billet à notre invité avant le {date} ?|Passe chercher les bracelets à l'accueil après {time}
+Puoi trasferire il biglietto al nostro ospite prima del {date}?|Passa a prendere i braccialetti alla reception dopo le {time}
+
+# dining-car
+Could you get us a table at {time}?|The kitchen needs the number of meat-free meals before {date}
+Bekommst du für uns einen Tisch um {time} Uhr?|Die Küche braucht vor dem {date} die Zahl der vegetarischen Gerichte
+Tu peux nous trouver une table à {time} ?|La cuisine doit connaître le nombre de repas végétariens avant le {date}
+Ci prenoti un tavolo alle {time}?|Alla cucina serve il numero dei pasti vegetariani prima del {date}
+
+# taxi-receipt
+Can you include both cab slips in the report for {date}?|If we're billed twice for waiting, challenge the extra {price}
+Reichst du zum {date} beide Taxibelege ein?|Falls die Wartezeit doppelt berechnet wurde, beanstande die zusätzlichen {price}
+Tu peux joindre les deux tickets de taxi aux frais du {date} ?|Si l'attente est facturée deux fois, conteste les {price} en trop
+Puoi includere le due ricevute del taxi nelle spese del {date}?|Se l'attesa compare due volte contesta i {price} in più
+
+# campsite
+Can you get us a flat spot for the van on {date}?|Skip the power connection if it costs {price} or more per night
+Bekommst du für den {date} einen ebenen Platz für den Camper?|Verzichte ab {price} pro Nacht auf den Stromanschluss
+Tu peux trouver un terrain plat pour le camping-car le {date} ?|Renonce au branchement s'il coûte {price} ou plus par nuit
+Ci trovi un posto in piano per il camper per il {date}?|Rinuncia alla corrente se costa almeno {price} a notte
+
+# seat-downgrade
+Request another copy of the boarding pass from {date}|Claim back the {price} we paid for the seat
+Fordere die Bordkarte vom {date} noch einmal an|Lass dir die {price} für den Sitzplatz erstatten
+Demande un autre exemplaire de la carte d'embarquement du {date}|Réclame le remboursement des {price} payés pour le siège
+Richiedi un duplicato della carta d'imbarco del {date}|Chiedi indietro i {price} pagati per il posto
+
+# apartment-cleaning
+Forward the pictures of both kitchens to the owner|Can you verify the {price} for cleaning before you pay?
+Leite die Bilder der beiden Küchen an den Vermieter weiter|Prüfst du vor der Zahlung die {price} für die Reinigung?
+Transmets les images des deux cuisines au propriétaire|Tu peux contrôler les {price} de ménage avant de régler ?
+Inoltra al proprietario le immagini di entrambe le cucine|Verifichi i {price} per le pulizie prima di pagare?
+
+# tram-pass
+Add the airport fare for {date}|Wait until {time} to start the day pass
+Buche den Flughafenzuschlag für den {date}|Warte mit der Aktivierung der Tageskarte bis {time} Uhr
+Ajoute le supplément aéroport pour le {date}|Attends {time} pour activer le forfait de la journée
+Aggiungi il supplemento aeroporto per il {date}|Aspetta le {time} per attivare il biglietto giornaliero
+
+# conference-rate
+Get the conference discount applied by {date}|Ask the hotel to bill the association for the room
+Lass den Tagungsrabatt bis zum {date} eintragen|Bitte das Hotel, dem Verein das Zimmer in Rechnung zu stellen
+Fais appliquer la réduction du colloque avant le {date}|Demande à l'hôtel de facturer la chambre à l'association
+Fai applicare lo sconto del convegno entro il {date}|Chiedi all'albergo di fatturare la camera all'associazione
+
+# delayed-cruise
+Cut the guided walk down to an hour|If we're not alongside by {time}, could you cancel the lunch booking?
+Kürze den Rundgang auf eine Stunde|Stornierst du das Mittagessen, wenn wir bis {time} Uhr nicht am Kai sind?
+Limite la promenade guidée à une heure|Si on n'est pas à quai avant {time}, tu peux annuler la réservation du déjeuner ?
+Riduci il giro guidato a un'ora|Se non siamo al molo entro le {time} puoi disdire il pranzo?
+
+# bag-locker
+Reserve a long compartment starting at {time} on {date}|If the flag bag is too big, could you give it to the porter?
+Buche für den {date} ab {time} Uhr ein langes Schließfach|Gibst du die Fahnentasche beim Gepäckdienst ab, falls sie zu groß ist?
+Loue un casier long dès {time} le {date}|Si le sac des drapeaux est trop grand, tu peux le laisser au bagagiste ?
+Riserva un vano lungo a partire dalle {time} del {date}|Se la sacca delle bandiere è troppo grande la lasci al facchino?
+
+# hotel-noise
+Can we get a room on the garden side?|Turn down the upgrade if the balcony overlooks the market
+Bekommen wir ein Zimmer zur Gartenseite?|Lehne das Angebot ab, wenn der Balkon zum Markt geht
+Tu peux nous trouver une chambre qui donne sur le jardin ?|Refuse le surclassement si le balcon donne sur le marché
+Ci trovi una stanza che dia sul giardino?|Rifiuta il cambio se il balcone dà sul mercato
+
+# passport-tour
+Could you check when your document expires before {date}?|Hold places on the short route without the border crossing just in case
+Siehst du vor dem {date} nach, wann dein Dokument abläuft?|Halte vorsorglich Plätze auf der kurzen Strecke ohne Grenzübertritt frei
+Tu peux vérifier la validité de ton document avant le {date} ?|Garde des places sur le trajet court sans frontière par précaution
+Controlli quando scade il documento prima del {date}?|Tieni per sicurezza dei posti sul percorso breve senza frontiera
+
+# station-change
+Share the location of the university stop with everyone|Can you redirect the bags before {time}?
+Teile den Standort der Universitätshaltestelle mit allen|Lässt du das Gepäck vor {time} Uhr umleiten?
+Partage la position de l'arrêt de l'université avec tout le monde|Tu peux rediriger les bagages avant {time} ?
+Condividi con tutti la posizione della fermata dell'università|Puoi far deviare i bagagli prima delle {time}?
+
+# dive-boat
+Set aside two rental masks for {date}|How many of us need a place on the boat back at {later}?
+Lass für den {date} zwei Leihmasken zurücklegen|Wie viele von uns brauchen um {later} Uhr einen Platz auf dem Boot zurück?
+Mets deux masques de location de côté pour le {date}|Combien de personnes veulent une place sur le bateau du retour de {later} ?
+Metti da parte due maschere a noleggio per il {date}|A quanti di noi serve un posto sulla barca di ritorno delle {later}?
+
+# split-ticket
+Can you keep both tickets for {date}?|Does the {time} service still stop at the junction?
+Hebst du für den {date} beide Tickets auf?|Hält die Verbindung um {time} Uhr noch am Knotenbahnhof?
+Tu peux conserver les deux billets pour le {date} ?|Le train de {time} s'arrête toujours à la gare de bifurcation ?
+Puoi tenere tutti e due i biglietti per il {date}?|Il treno delle {time} ferma ancora allo scalo?
+
+# lost-camera
+Can you describe the lettering on the strap by {date}?|Don't agree to the {price} shipping fee until the camera is identified
+Beschreibst du bis zum {date} die Buchstaben auf dem Gurt?|Stimme dem Porto von {price} erst zu, wenn die Kamera identifiziert ist
+Tu peux décrire les lettres sur la sangle avant le {date} ?|Attends l'identification de l'appareil avant d'accepter les {price} d'envoi
+Puoi descrivere le lettere sulla tracolla entro il {date}?|Non accettare i {price} di spedizione finché non identificano la macchina fotografica
+
+# hotel-closure
+Only agree to the new hotel by {date} if the price stays the same|Could you arrange for the bags to go to the new entrance?
+Sag dem anderen Hotel bis zum {date} nur bei gleichem Preis zu|Kannst du das Gepäck zum neuen Eingang schicken lassen?
+Ne confirme l'autre hôtel avant le {date} que si le prix reste le même|Tu peux faire envoyer les bagages à la nouvelle entrée ?
+Conferma il nuovo albergo entro il {date} solo se il prezzo non cambia|Puoi far portare i bagagli al nuovo ingresso?
+
+# rail-strike
+If the strike is confirmed, could you take the guaranteed departure at {early}?|Can we hold the coach seats until {date}?
+Nimmst du bei Streik die garantierte Verbindung um {early} Uhr?|Kannst du die Busplätze bis zum {date} freihalten?
+En cas de grève, tu peux passer au départ garanti de {early} ?|Tu peux garder les places de car jusqu'au {date} ?
+In caso di sciopero puoi prendere la corsa garantita delle {early}?|Puoi tenere i posti sul pullman fino al {date}?
+
+# car-fuel
+Could you forward the petrol slip from {date}?|Can you object to the {price} fuel fee within {n} days?
+Schickst du den Tankbeleg vom {date} weiter?|Kannst du die Tankkosten von {price} innerhalb von {n} Tagen beanstanden?
+Tu peux transmettre le reçu de la station du {date} ?|Peux-tu contester les {price} de carburant dans les {n} jours ?
+Puoi inoltrare la ricevuta del distributore del {date}?|Puoi contestare l'addebito di {price} per il carburante entro {n} giorni?
+
+# trip-insurance
+Can you explain the night on the coach to the insurer by {date}?|Take the hotel's earlier refund of {price} off the total
+Erklärst du der Versicherung bis zum {date} die Nacht im Bus?|Rechne die Rückzahlung des Hotels von {price} aus dem Gesamtbetrag heraus
+Tu peux expliquer la nuit en car à l'assureur avant le {date} ?|Retire du total les {price} que l'hôtel a déjà remboursés
+Puoi spiegare all'assicurazione la notte in pullman entro il {date}?|Togli dal totale i {price} già restituiti dall'albergo
+
+# overbooked-flight
+Don't surrender a seat without a written offer of compensation|Make sure we have two confirmed seats for {date}
+Gib keinen Platz ohne schriftliches Entschädigungsangebot ab|Lass dir zwei Plätze für den {date} bestätigen
+Ne cède pas de place sans offre d'indemnisation écrite|Fais confirmer deux sièges pour le {date}
+Non cedere il posto senza un'offerta scritta di indennizzo|Fatti confermare due posti per il {date}
+
+# kayak-tide
+Can you set our kayak departure for {time} on {date}?|If the wind changes, send a van to the sheltered beach for the return
+Legst du den Start am {date} auf {time} Uhr?|Schick bei Winddrehung einen Kleinbus zur Abholung an den geschützten Strand
+Tu peux fixer la mise à l'eau du {date} à {time} ?|Si le vent change, envoie un minibus à la plage abritée pour le retour
+Puoi fissare la partenza in kayak del {date} alle {time}?|Se gira il vento manda un pulmino alla spiaggia riparata per il ritorno
+
+# local-tax
+Can you verify how many nights are taxable before we leave on {date}?|Get a separate slip for the {price} in tourist tax
+Prüfst du vor unserer Abreise am {date}, für wie viele Nächte die Taxe anfällt?|Hol einen gesonderten Beleg für die {price} Kurtaxe
+Tu peux vérifier le nombre de nuits taxées avant notre départ du {date} ?|Obtiens un justificatif à part pour les {price} de taxe de séjour
+Controlli quante notti sono tassate prima di partire il {date}?|Ritira una ricevuta a parte per i {price} di imposta di soggiorno
+
+# ferry-rail
+Can you collect the boat voucher from the station by {time}?|If the port bus costs extra, reserve it for {date}
+Holst du den Schiffsgutschein bis {time} Uhr am Bahnhof ab?|Falls der Hafenbus extra kostet, reserviere ihn für den {date}
+Tu peux récupérer le bon du bateau à la gare avant {time} ?|Si le bus du port est en supplément, réserve-le pour le {date}
+Puoi ritirare il buono per la nave in stazione entro le {time}?|Se il bus del porto è a pagamento prenotalo per il {date}

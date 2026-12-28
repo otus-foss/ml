@@ -1,0 +1,179 @@
+# list
+These are the two requests from my first message. The copy in my notebook has them in this order.
+Das sind die beiden Bitten aus meiner Nachricht von damals. In meinem Notizbuch stehen sie in dieser Reihenfolge.
+Voici les deux demandes de mon premier message. Je les retrouve dans cet ordre dans mon carnet.
+Queste erano le due richieste del mio primo messaggio. Nel mio quaderno figurano in quest'ordine.
+
+# done
+I've taken care of the {x} item on the list below. Could you still handle the {y} one?
+Den {x} Punkt auf der Liste unten habe ich erledigt. Kannst du den {y} noch übernehmen?
+Je me suis occupé du {x} point de la liste ci-dessous. Tu peux toujours prendre le {y} en charge ?
+Ho già sistemato il {x} punto dell'elenco qui sotto. Puoi ancora occuparti del {y}?
+
+# cancel
+The {y} request stands as written. We dropped the {x} one after the call.
+Die {y} Bitte gilt weiterhin so, wie sie da steht. Die {x} haben wir nach dem Gespräch gestrichen.
+La {y} demande tient toujours telle quelle. On a retiré la {x} après l'appel.
+La {y} richiesta resta valida così com'è. Dopo la telefonata abbiamo ritirato la {x}.
+
+# finished
+The {x} one is done. That leaves you the {y} one.
+Der {x} Punkt ist erledigt. Damit bleibt dir der {y}.
+Le {x} point est réglé. Il te reste le {y}.
+Il {x} punto è a posto. Ti resta il {y}.
+
+# unsure
+I heard two different accounts of the {x} request and still can't tell whether it applies. The {y} is definitely yours to carry out.
+Zur {xd} Bitte habe ich zwei verschiedene Auskünfte bekommen und weiss immer noch nicht, ob sie gilt. Die {y} bleibt auf jeden Fall bei dir.
+J'ai eu deux versions pour la {x} demande et je ne sais toujours pas si elle tient. La {y} reste bien à ta charge.
+Sulla {x} richiesta ho avuto due versioni diverse e non so ancora se sia valida. La {y} resta sicuramente di tua competenza.
+
+# only
+Of the two requests below only the {y} still applies. We withdrew the {x}.
+Von den beiden Bitten unten gilt nur noch die {y}. Die {x} haben wir zurückgezogen.
+Des deux demandes ci-dessous seule la {y} tient encore. On a retiré la {x}.
+Delle due richieste qui sotto resta valida solo la {y}. Abbiamo ritirato la {x}.
+
+# undone
+I thought the {y} item was done too. Turns out I was looking at the wrong line. Only the {x} is finished and I still need your help with the {y}.
+Ich dachte, der {y} Punkt sei auch erledigt. Ich war in der Zeile verrutscht. Nur der {x} ist erledigt und beim {yd} brauche ich noch deine Hilfe.
+Je pensais que le {y} point était réglé aussi. Je me suis trompé de ligne. Seul le {x} est terminé et j'ai toujours besoin de toi pour le {y}.
+Pensavo che anche il {y} punto fosse a posto. Avevo sbagliato riga. Solo il {x} è concluso e per il {y} ho ancora bisogno di te.
+
+# later
+I caught up with the crew again just before they left. One thing has changed since I wrote that down.
+Kurz bevor das Team ging, haben wir noch einmal gesprochen. Seit ich das aufgeschrieben habe, hat sich eine Sache geändert.
+J'ai pu reparler à l'équipe juste avant son départ. Une chose a changé depuis que j'ai écrit ça.
+Ho risentito la squadra poco prima che andasse via. Da quando ho scritto queste righe è cambiata una cosa.
+
+# shortlist
+My notes from the call
+Meine Notizen vom Telefonat
+Mes notes de l'appel
+I miei appunti della telefonata
+
+# outside
+One line crept in from the paperwork for a different event. This has nothing to do with our booking.
+Eine Zeile ist aus den Unterlagen einer anderen Veranstaltung hineingerutscht. Das hier gehört nicht zu unserer Buchung.
+Une ligne vient du dossier d'une autre manifestation. Ce qui suit ne concerne pas notre réservation.
+È finita qui una riga dal fascicolo di un altro evento. Questa voce non riguarda la nostra prenotazione.
+
+# restored
+I had crossed out both lines during the call. That was my mistake. Both requests are back on the list and I need you to take care of them.
+Ich hatte beide Zeilen beim Telefonieren gestrichen. Das war mein Fehler. Beide Bitten gelten wieder und ich brauche bei beiden deine Hilfe.
+J'avais rayé les deux lignes pendant l'appel. C'était une erreur de ma part. Les deux demandes tiennent à nouveau et je compte sur toi pour les deux.
+Durante la telefonata avevo cancellato entrambe le righe per errore. Le due richieste sono di nuovo valide e ho bisogno che te ne occupi tu.
+
+# apart
+There's one other point that came up separately when we went through the paperwork together.
+Als wir die Unterlagen gemeinsam durchgingen, kam unabhängig davon noch ein Punkt zur Sprache.
+Il y a un autre point dont on a parlé à part en reprenant le dossier ensemble.
+Rivedendo insieme i documenti è venuta fuori anche un'altra cosa, a parte.
+
+# paper
+I found the page from our first conversation while I was sorting through the paperwork. This is what I had written down at the time.
+Beim Sortieren der Unterlagen habe ich die Seite von unserem ersten Gespräch gefunden. Das hatte ich mir damals aufgeschrieben.
+En rangeant mes papiers j'ai retrouvé la page de notre première conversation. Voilà ce que j'avais noté à l'époque.
+Mettendo in ordine i documenti ho ritrovato la pagina della nostra prima conversazione. All'epoca avevo preso questi appunti.
+
+# before
+I added this to the file after the last call.
+Das habe ich nach dem letzten Telefonat in den Unterlagen ergänzt.
+J'ai ajouté ce point au dossier après le dernier appel.
+Ho aggiunto questa voce alla pratica dopo l'ultima telefonata.
+
+# middle
+The middle line is for our booking after all. I've already taken care of the request at the top.
+Die mittlere Zeile gehört doch zu unserer Buchung. Die Bitte ganz oben habe ich schon erledigt.
+La ligne du milieu concerne bien notre réservation. Je me suis déjà chargé de la demande tout en haut.
+La riga in mezzo riguarda proprio la nostra prenotazione. Ho già provveduto alla richiesta in cima.
+
+# top
+The middle line is for a different booking after all. I still need you to take care of the request at the top.
+Die mittlere Zeile gehört doch zu einer anderen Buchung. Für die Bitte ganz oben brauche ich noch deine Hilfe.
+La ligne du milieu concerne une autre réservation finalement. Je compte toujours sur toi pour la demande tout en haut.
+La riga in mezzo riguarda un'altra prenotazione. Per la richiesta in cima ho ancora bisogno del tuo aiuto.
+
+# done1
+The {y} job below still needs doing. I got the {x} one out of the way this morning.
+Den {y} Punkt unten müsstest du noch übernehmen. Den {x} habe ich heute früh erledigt.
+Il reste le {y} point de la liste qui suit. J'ai réglé le {x} ce matin.
+Resta da fare il {y} punto qui sotto. Al {x} ho già pensato io stamattina.
+
+# done2
+We split the work while you were out. I finished the {x} item and left you the {y} one.
+Während du weg warst, haben wir die Arbeit aufgeteilt. Den {x} Punkt habe ich erledigt und den {y} dir überlassen.
+On a partagé le travail pendant ton absence. J'ai terminé le {x} point et je t'ai laissé le {y}.
+Ci siamo divisi il lavoro in tua assenza. Ho completato il {x} punto e ti ho lasciato il {y}.
+
+# cancel1
+We changed our minds about the {x} request. It can come off your list. The {y} is still on.
+Bei der {xd} Bitte haben wir es uns anders überlegt. Die fällt weg. Die {y} gilt nach wie vor.
+On a changé d'avis pour la {x} demande. Elle tombe à l'eau. La {y} tient toujours.
+Abbiamo cambiato idea sulla {x} richiesta. È annullata. La {y} resta valida.
+
+# cancel2
+I put a line through the {x} request in my copy. It's been cancelled. We still need the {y}.
+In meiner Kopie habe ich die {x} Bitte gestrichen. Sie hat sich erledigt. Die {y} gilt weiterhin.
+J'ai barré la {x} demande sur ma copie. Elle est annulée. On a toujours besoin de la {y}.
+Sulla mia copia ho cancellato la {x} richiesta perché è stata ritirata. Ci serve ancora la {y}.
+
+# finished1
+Could you handle the {y}? I did the {x} on my way back.
+Kannst du dich um den {yd} Punkt kümmern? Den {xd} habe ich auf dem Rückweg erledigt.
+Tu peux prendre le {y} point ? J'ai réglé le {x} en rentrant.
+Ti occupi del {y} punto? Al {x} ho pensato io al ritorno.
+
+# finished2
+I ticked off the {x} in my notebook when I finished it. The {y} is still on your list.
+Den {xd} Punkt habe ich nach getaner Arbeit in meinem Heft abgehakt. Der {y} steht noch auf deiner Liste.
+J'ai coché le {x} point dans mon carnet après l'avoir fait. Le {y} reste sur ta liste.
+Ho spuntato il {x} punto sul quaderno dopo averlo fatto. Il {y} resta sul tuo elenco.
+
+# unsure1
+It's the {y} request I need you to handle. I can't tell from the notes whether we dropped the {x} or kept it.
+Die {y} Bitte geht an dich. Bei der {xd} ist aus den Notizen nicht ersichtlich, ob wir sie gestrichen oder beibehalten haben.
+C'est la {y} demande que je te confie. Mes notes ne disent pas si on a gardé ou abandonné la {x}.
+Ti affido la {y} richiesta. Dagli appunti non capisco se abbiamo mantenuto o ritirato la {x}.
+
+# unsure2
+Nobody remembers what we decided about the {x} request. The {y} still stands and I'm counting on you for it.
+An die Entscheidung zur {xd} Bitte erinnert sich niemand. Die {y} gilt noch und ich zähle dabei auf dich.
+Personne ne se rappelle ce qu'on a décidé pour la {x} demande. La {y} tient toujours et je compte sur toi pour ça.
+Nessuno ricorda la decisione sulla {x} richiesta. La {y} resta valida e conto su di te.
+
+# only1
+We've scrapped the {x} request in the note below. The {y} is the one I still need help with.
+Die {x} Bitte in der Notiz unten ist gestrichen. Bei der {yd} brauche ich noch Hilfe.
+On a laissé tomber la {x} demande de la note ci-dessous. J'ai encore besoin d'aide pour la {y}.
+Abbiamo lasciato perdere la {x} richiesta della nota qui sotto. Mi serve ancora una mano per la {y}.
+
+# only2
+The change only affects the {x} request. It's off. The {y} is still yours.
+Die Änderung betrifft nur die {x} Bitte. Sie fällt weg. Die {y} bleibt bei dir.
+Le changement ne concerne que la {x} demande. Elle est annulée. La {y} reste pour toi.
+La modifica riguarda solo la {x} richiesta. È annullata. La {y} resta a te.
+
+# undone1
+The {x} item is the one we finished together. I had marked the {y} as done instead. That one is still for you.
+Der {x} Punkt ist der, den wir gemeinsam erledigt haben. Ich hatte versehentlich den {yd} abgehakt. Der bleibt noch für dich.
+C'est le {x} point qu'on a terminé ensemble. J'avais coché le {y} par erreur. Celui-là reste pour toi.
+Il {x} punto è quello che abbiamo finito insieme. Avevo spuntato il {y} per errore. Quello resta da fare a te.
+
+# undone2
+The office thought both jobs were finished. I've checked. The {x} is done but the {y} still needs your attention.
+Im Büro hiess es, beides sei erledigt. Ich habe nachgesehen. Der {x} Punkt ist erledigt, um den {yd} musst du dich noch kümmern.
+Au bureau on pensait que tout était fait. J'ai vérifié. Le {x} point est réglé mais tu dois encore t'occuper du {y}.
+In ufficio pensavano che fosse tutto fatto. Ho controllato. Il {x} punto è a posto ma devi ancora occuparti del {y}.
+
+# start
+I got the request in the middle done before I left. The line at the very top is for our booking.
+Die Bitte in der Mitte habe ich vor dem Gehen erledigt. Die Zeile ganz oben gehört zu unserer Buchung.
+J'ai réglé la demande du milieu avant de partir. La ligne tout en haut concerne notre réservation.
+Ho sistemato la richiesta in mezzo prima di uscire. La riga in cima riguarda la nostra prenotazione.
+
+# center
+I left the request in the middle for you to handle. The line at the very top is for a different booking.
+Die Bitte in der Mitte habe ich dir überlassen. Die Zeile ganz oben gehört zu einer anderen Buchung.
+Je t'ai laissé la demande du milieu. La ligne tout en haut concerne une autre réservation.
+Ho lasciato a te la richiesta in mezzo. La riga in cima riguarda un'altra prenotazione.
