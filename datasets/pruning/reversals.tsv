@@ -1,0 +1,16 @@
+en	It's our last day at the studio. [Take the striped rug home].	sender|Leave the rug here.~sender|Take the rug with you.	sender|Take the rug with you.~sender|Leave the rug here.	active	withdrawn
+en	I've got a shift tomorrow. [Cover my desk until lunch]. You can use my chair.	sender|I need cover until noon.~sender|I'll be in all morning, no cover needed.	sender|I'll be in all morning, no cover needed.~sender|I need cover until noon.	withdrawn	active
+en	The inventory is done. [Send a copy to Lou].	sender|Lou needs a copy.~sender|Send it only to Kit.	sender|Send it only to Kit.~sender|Lou needs a copy.	replaced	active
+en	The wind has picked up. [Please close the skylight].	sender|Keep it open.~sender|Shut it tight.	sender|Shut it tight.~sender|Keep it open.	active	withdrawn
+de	Der Ofen läuft schon. [Bring mir bitte noch Hefe mit].	sender|Ich brauche die Hefe.~sender|Lass die Hefe weg.	sender|Lass die Hefe weg.~sender|Ich brauche die Hefe.	withdrawn	active
+de	Es geht um die Lesung. [Reserviere mir einen Platz vorne].	sender|Ich bleibe daheim, bitte nichts reservieren.~sender|Ich komme mit, bitte reservieren.	sender|Ich komme mit, bitte reservieren.~sender|Ich bleibe daheim, bitte nichts reservieren.	active	withdrawn
+de	[Hol mich am Kino ab]. Meine Schicht endet um acht.	sender|Treffpunkt Kino.~sender|Komm stattdessen zur Post.	sender|Komm stattdessen zur Post.~sender|Treffpunkt Kino.	replaced	active
+de	Das Bild hängt schief. [Kannst du die Leiter holen]?	sender|Wir kommen ohne Leiter aus.~sender|Hol bitte die Leiter.	sender|Hol bitte die Leiter.~sender|Wir kommen ohne Leiter aus.	active	withdrawn
+fr	La salle est petite. [Garde deux places pour mes parents].	sender|Ils restent chez eux, inutile de garder des places.~sender|Ils viennent, garde deux places.	sender|Ils viennent, garde deux places.~sender|Ils restent chez eux, inutile de garder des places.	active	withdrawn
+fr	Le toit fuit. [Appelle le syndic ce soir].	sender|Appelle le syndic.~sender|Ne téléphone à personne.	sender|Ne téléphone à personne.~sender|Appelle le syndic.	withdrawn	active
+fr	[Dépose le vélo au garage]. Le frein est cassé.	sender|Mets le vélo dans la cour.~sender|Le vélo va au garage.	sender|Le vélo va au garage.~sender|Mets le vélo dans la cour.	active	replaced
+fr	Le café sera prêt à neuf heures. [Achète du lait entier].	sender|Il faut du lait.~sender|On se passe de lait.	sender|On se passe de lait.~sender|Il faut du lait.	withdrawn	active
+it	La strada è stretta. [Parcheggia davanti alla scuola].	sender|Lascia la macchina davanti alla scuola.~sender|Parcheggia invece in piazza.	sender|Parcheggia invece in piazza.~sender|Lascia la macchina davanti alla scuola.	replaced	active
+it	Il giardino è secco. [Bagna i pomodori stasera].	sender|Non serve annaffiare.~sender|Dai acqua ai pomodori.	sender|Dai acqua ai pomodori.~sender|Non serve annaffiare.	active	withdrawn
+it	[Porta le cuffie in ufficio]. La riunione inizia presto.	sender|Porta le cuffie.~sender|Non portare le cuffie.	sender|Non portare le cuffie.~sender|Porta le cuffie.	withdrawn	active
+it	Ho lasciato il portafoglio a casa. [Anticipami i soldi per il pranzo].	sender|Non mi occorre un prestito.~sender|Mi servono i soldi per mangiare.	sender|Mi servono i soldi per mangiare.~sender|Non mi occorre un prestito.	active	withdrawn

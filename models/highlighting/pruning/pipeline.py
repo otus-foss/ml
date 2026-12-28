@@ -69,17 +69,28 @@ def split(item, minimum=0):
     return (body, spans) if len(spans) <= 128 else (None, [])
 
 
-def context(row):
+SPEAKERS = ("sender", "me", "other")
+
+
+def context(row, ordered=False):
     history, later = row.get("history", []), row.get("later", [])
     if len(history) > 5 or len(later) > 4:
         return None
     result = []
     for direction, messages in ((-1, history), (1, later)):
-        for msg in messages:
+        for position, msg in enumerate(messages):
+            role = msg.get("speaker") if isinstance(msg, dict) else None
+            if ordered and role is not None and role not in SPEAKERS:
+                return None
             body, spans = split({"text": msg} if isinstance(msg, str) else msg)
             if not spans:
                 return None
-            result.extend((direction, body.text[a:b]) for a, b in spans)
+            key = (
+                (direction, role, position == len(messages) - 1)
+                if ordered
+                else direction
+            )
+            result.extend((key, body.text[a:b]) for a, b in spans)
     return result
 
 
@@ -87,14 +98,27 @@ def words(text):
     return set(re.findall(r"\w+", text.casefold()))
 
 
-def evidence(phrases, index, turns):
+def evidence(phrases, index, turns, ordered=False):
     focus = phrases[index]
     tokens = words(focus)
     others = set().union(*(words(s) for j, s in enumerate(phrases) if j != index))
     result = []
-    for direction, msg in turns + [
+    siblings = [
         (0.5 if j > index else -0.5, s) for j, s in enumerate(phrases) if j != index
-    ]:
+    ]
+    if ordered:
+        # Preserve turn order. The recurrent head sees the current message between replies.
+        before = [t for t in turns if t[0][0] < 0]
+        after = [t for t in turns if t[0][0] > 0]
+        if len(turns) + len(siblings) > MAX_CONTEXT:
+            keep = sorted(
+                range(len(siblings)), key=lambda j: -len(tokens & words(siblings[j][1]))
+            )[: MAX_CONTEXT - len(turns)]
+            siblings = [siblings[j] for j in sorted(keep)]
+        sequence = before + [((d, "sender", False), s) for d, s in siblings] + after
+    else:
+        sequence = [((d, None, False), s) for d, s in turns + siblings]
+    for (direction, role, last), msg in sequence:
         shared = tokens & words(msg)
         result.append(
             (
@@ -106,9 +130,16 @@ def evidence(phrases, index, turns):
                     float(bool(shared - others)),
                     float(bool(shared & others)),
                     float(any(any(c.isdigit() for c in w) for w in shared)),
-                ],
+                ]
+                + (
+                    [float(role == r) for r in SPEAKERS] + [float(last)]
+                    if ordered
+                    else []
+                ),
             )
         )
+    if ordered:
+        return result
     return sorted(result, key=lambda x: (x[1][3], x[1][2], x[1][0]), reverse=True)[
         :MAX_CONTEXT
     ]
@@ -134,10 +165,10 @@ class Heads(nn.Module):
         return self.status(torch.cat([q, context], -1))
 
 
-def batch(rows, vectors):
+def batch(rows, vectors, feature_count=6):
     width = max(1, max(len(pairs) for _, pairs in rows))
     ids = torch.zeros(len(rows), width, dtype=torch.long)
-    features = torch.zeros(len(rows), width, 6)
+    features = torch.zeros(len(rows), width, feature_count)
     mask = torch.zeros(len(rows), width, dtype=torch.bool)
     for i, (_, pairs) in enumerate(rows):
         if pairs:
@@ -150,9 +181,12 @@ def batch(rows, vectors):
 class Reader:
     """One instance per conversation. Pass the complete trusted thread on each update."""
 
+    ordered = False
+    model = Heads
+
     def __init__(self, assets, checkpoint):
         self.encoder = Encoder(Path(assets), 4)
-        self.heads = Heads()
+        self.heads = self.model()
         self.heads.load_state_dict(load_file(checkpoint))
         self.heads.eval()
         self.cache = OrderedDict()
@@ -162,7 +196,19 @@ class Reader:
         body, spans = split(row, minimum)
         if not spans:
             return []
-        turns = context(row)
+        return select(
+            body,
+            [
+                candidate
+                for candidate, prob in self.proposals(row, body, spans)
+                if prob >= KEEP
+            ],
+            density,
+        )
+
+    @torch.no_grad()
+    def proposals(self, row, body, spans):
+        turns = context(row, self.ordered)
         if turns is None or len(turns) > MAX_CONTEXT:
             return []
         phrases = [body.text[a:b] for a, b in spans]
@@ -184,13 +230,19 @@ class Reader:
         if not proposed:
             return []
         rows = [
-            (ids[phrases[i]], [(ids[m], f) for m, f in evidence(phrases, i, turns)])
+            (
+                ids[phrases[i]],
+                [(ids[m], f) for m, f in evidence(phrases, i, turns, self.ordered)],
+            )
             for i in proposed
         ]
-        active = self.heads.prune(*batch(rows, vectors)).softmax(-1)[:, 0]
-        ranked = [
-            Candidate(*spans[i], count_units(phrases[i]), float(scores[i] * p))
+        active = self.heads.prune(
+            *batch(rows, vectors, 10 if self.ordered else 6)
+        ).softmax(-1)[:, 0]
+        return [
+            (
+                Candidate(*spans[i], count_units(phrases[i]), float(scores[i] * p)),
+                float(p),
+            )
             for i, p in zip(proposed, active, strict=True)
-            if p >= KEEP
         ]
-        return select(body, ranked, density)

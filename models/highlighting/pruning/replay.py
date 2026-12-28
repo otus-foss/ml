@@ -15,11 +15,18 @@ from vendor.import_shards import convert
 from pipeline import DENSITIES, Candidate, Reader, count_units, select, split
 
 
-def replay(quality, assets, folder):
+def replay(quality, assets, folder, model="original"):
     path = quality / "dev.jsonl"
     check(path, read(quality / "manifest.json")["splits"]["dev"]["sha256"])
     rows = balanced(list(map(json.loads, path.read_bytes().splitlines())))[:1536]
-    reader = Reader(assets, folder / "heads.safetensors")
+    if model == "ordered":
+        from ordered import OrderedReader
+
+        reader = OrderedReader(assets, folder / "timeline.safetensors")
+    elif model == "original":
+        reader = Reader(assets, folder / "heads.safetensors")
+    else:
+        raise ValueError(model)
     counts = Counter()
     for row in rows:
         item, gold = convert(row)
@@ -59,4 +66,4 @@ def replay(quality, assets, folder):
 
 
 if __name__ == "__main__":
-    replay(*map(Path, sys.argv[1:]))
+    replay(*map(Path, sys.argv[1:4]), *sys.argv[4:])
