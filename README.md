@@ -1,23 +1,21 @@
-# Otus ML
+![Otus ML](.github/banner.png)
 
-Train and evaluate local mail models here. The apps build without this checkout.
-Keep it next to `core`, `mail` and `calendar` for the Kotlin compatibility tests.
+Otus ML trains and tests models that run on your phone. [Otus Mail](https://github.com/otus-foss/mail)
+uses the optional [date model](models/date-detection/README.md) to tell a payment deadline from
+an event, a renewal or the end of a trial.
 
-- [Date detection](models/date-detection/README.md) trains and exports the optional model used by Mail.
-- [Highlighting](models/highlighting/README.md) selects phrases in the original text. Its [generators](datasets/highlighting/README.md) reproduce 50,000 synthetic messages.
-- [Grouping](models/grouping/README.md) estimates whether a newer message replaces an older one.
+## Experiments
 
-Highlighting and grouping are experiments. Neither has passed the checks for a phone release.
-Keep private mail, held-out evaluations, signing keys and model files outside Git.
-The training guides list the required external assets.
+- [Highlighting](models/highlighting/README.md) picks out requests and deadlines that still apply.
+- The corrections model identifies which details a later reply changes.
+- [Grouping](models/grouping/README.md) checks whether a newer email replaces an earlier one.
 
-## Checks
+## Contributing
 
-Run from this directory with Python 3.12 and OpenSSL.
+See [synthetic email datasets](datasets/highlighting/README.md) and [model releases](releases/README.md).
+Keep private mail, held-out test sets, model weights and signing keys out of Git.
 
-```sh
-python3 -m unittest discover -s tests
-(cd models/grouping && python3 -B -m unittest test_grouping)
-```
+## License
 
-See [model releases](releases/README.md) to prepare a signed update without changing the app.
+GPL-3.0-or-later, with an [additional permission](LICENSE-EXCEPTION.md) that allows app-store
+distribution while the source stays public. See [LICENSE](LICENSE).
