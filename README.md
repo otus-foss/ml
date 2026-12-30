@@ -7,7 +7,7 @@ an event, a renewal or the end of a trial.
 ## Experiments
 
 - [Highlighting](models/highlighting/README.md) picks out requests and deadlines that still apply.
-- The corrections model identifies which details a later reply changes.
+- [Corrections](models/relations/README.md) identifies which details a later reply changes.
 - [Grouping](models/grouping/README.md) checks whether a newer email replaces an earlier one.
 
 ## Contributing

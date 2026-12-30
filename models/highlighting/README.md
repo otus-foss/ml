@@ -6,6 +6,10 @@ of the four layers to distinguish open requests from completed or withdrawn
 ones within a message. Both choose exact ranges in the original text.
 These experiments do not use conversation history.
 
+The [two-head experiment](pruning/README.md) uses a shared frozen encoder, then checks each proposed phrase against earlier and later messages before applying the display budget.
+
+The [compact experiment](compact/README.md) trains three small classifiers on Mail’s own phrase candidates and compares their displayed choices with v1.
+
 ## Inputs
 
 Use a clean copy on Linux with Python 3.12, CPU PyTorch and more than 26 GiB
